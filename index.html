@@ -315,6 +315,48 @@
       text-align: center;
     }
 
+    .capa-foto-box {
+      margin-top: 18px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      background: var(--card-bg);
+    }
+    .capa-foto-box img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .capa-foto-legenda {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .cam-capa-box {
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #fff;
+    }
+    .cam-capa-btn {
+      border: 1px solid var(--text);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cam-capa-btn:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+
     footer {
       text-align: center;
       font-size: 12px;
@@ -361,6 +403,7 @@
       <div>
         <div class="section-label">O que importa hoje (por prioridade)</div>
         <ul class="lead-list" id="resumo-dia"></ul>
+        <div id="capa-foto-wrap"></div>
       </div>
 
       <aside class="editorial-box">
@@ -446,6 +489,32 @@
           }
           ul.appendChild(li);
         });
+
+        // Foto / Mapa de destaque na capa + câmera rápida
+        const fWrap = document.getElementById('capa-foto-wrap');
+        fWrap.innerHTML = '';
+        if (d.imagem_capa && d.imagem_capa.img_url) {
+          fWrap.innerHTML += `
+            <div class="capa-foto-box">
+              <div class="section-label" style="margin-bottom:8px;">${d.imagem_capa.titulo || 'Destaque visual'}</div>
+              <a href="${d.imagem_capa.fonte_url || '#'}" target="_blank" rel="noopener">
+                <img src="${d.imagem_capa.img_url}" alt="Destaque visual" />
+              </a>
+              <div class="capa-foto-legenda">${d.imagem_capa.legenda || ''}</div>
+            </div>
+          `;
+        }
+        if (d.camera_capa && d.camera_capa.url) {
+          fWrap.innerHTML += `
+            <div class="cam-capa-box">
+              <div>
+                <div style="font-size:12px;font-weight:600;">Câmera ao vivo · ${d.camera_capa.nome || 'Tallinn'}</div>
+                <div style="font-size:11px;color:var(--muted);">${d.camera_capa.desc || 'Monitoramento direto'}</div>
+              </div>
+              <a class="cam-capa-btn" href="${d.camera_capa.url}" target="_blank" rel="noopener">Abrir câmera</a>
+            </div>
+          `;
+        }
 
         // Capas dos jornais
         const grid = document.getElementById('capas-grid');

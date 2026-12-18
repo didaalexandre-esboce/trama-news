@@ -1,6 +1,6 @@
 {
   "data_edicao": "Sexta-feira, 18 de dezembro de 2026",
-  "ultima_atualizacao": "18/12/2026 · 06:25 (BRT)",
+  "ultima_atualizacao": "18/12/2026 · 11:25 (BRT)",
   "nivel": "verde",
   "titulo_nivel": "Rotina normal em Keila e Tallinn · Fronteiras terrestres com a Rússia fechadas preventivamente",
   "mercados": [
@@ -25,8 +25,26 @@
       "texto": "Comando militar estoniano classificou relatórios recentes do Kremlin sobre avanços na Ucrânia como encenação política, sem impacto direto na segurança de viagem na Estônia."
     }
   ],
+  "imagem_capa": {
+    "titulo": "Mapa OSINT de Rotas de Drones (DroneBomber · referência visual)",
+    "img_url": "img/mapa_dronebomber_2026-12-15.jpg",
+    "fonte_url": "https://x.com/DrnBmbr",
+    "legenda": "Exemplo de mapeamento de trajetórias (@DrnBmbr · fonte OSINT ucraniana — leitura de contexto, longe da região do Báltico)."
+  },
+  "camera_capa": {
+    "nome": "Aeroporto de Tallinn (TLL)",
+    "desc": "Acesso rápido à câmera ao vivo + 8 câmeras na aba Câmeras & Links",
+    "url": "https://webcamera24.com/pt/camera/estonia/tallinn-airport/"
+  },
   "nota_dida": "Estou acompanhando tudo de longe com a cabeça fria. A Estônia fechou as fronteiras terrestres com a Rússia por precaução contra sabotagem e fez reunião em Tallinn justamente para manter a rotina civil tranquila. Os voos em Tallinn seguem normais. Aproveitem Keila em paz — qualquer mudança real eu aviso aqui.",
   "capas": [
+    {
+      "fonte": "ISW · Study of War",
+      "vies": "Verificado · Análise",
+      "manchete": "Avaliação diária verificada sobre Rússia, Ucrânia e postura estratégica no Leste Europeu.",
+      "hora": "Referência Oficial",
+      "url": "https://understandingwar.org/analysis/russia-ukraine/"
+    },
     {
       "fonte": "ERR News",
       "vies": "Estônia · Oficial",
@@ -84,13 +102,6 @@
       "url": "https://www.reuters.com/"
     },
     {
-      "fonte": "The New York Times",
-      "vies": "EUA",
-      "manchete": "Acompanhamento de Washington sobre segurança europeia e mercados globais.",
-      "hora": "Global",
-      "url": "https://www.nytimes.com/"
-    },
-    {
       "fonte": "The Moscow Times",
       "vies": "Independente",
       "manchete": "Impactos econômicos internos na Rússia e reações diplomáticas no fim de ano.",
@@ -100,6 +111,11 @@
   ],
   "youtube": [
     {
+      "canal": "Denys Davydov (@CaptainDeny)",
+      "titulo": "Análise do front e vídeo sobre a postura estratégica da Rússia",
+      "url": "https://x.com/CaptainDeny/status/2133720006785740920/video/1"
+    },
+    {
       "canal": "TVP World",
       "titulo": "Cobertura Báltico, Polônia e segurança no Leste Europeu",
       "url": "https://www.youtube.com/@TVPWorld"
@@ -108,17 +124,12 @@
       "canal": "Professor HOC",
       "titulo": "Análise geopolítica diária (Brasil / Cenário Global)",
       "url": "https://www.youtube.com/@ProfessorHOC"
-    },
-    {
-      "canal": "Greg Terry Experience",
-      "titulo": "Resumo diário da situação Ucrânia–Rússia",
-      "url": "https://www.youtube.com/@GregTerryExperience"
     }
   ],
   "imagem_perdas": {
-    "titulo": "Quadro Diário de Perdas",
-    "img_url": "",
-    "fonte_url": "",
-    "legenda": "Me passe o link/nome do canal ou conta do X que gera essa imagem todo dia para eu plugar aqui."
+    "titulo": "Quadro Diário · @DefenceU (18/12/2026)",
+    "img_url": "img/perdas_defenceU_2026-12-18.jpg",
+    "fonte_url": "https://x.com/DefenceU",
+    "legenda": "Arte oficial diária (@DefenceU · Estado-Maior da Ucrânia) — atualizado em 18/12/2026."
   }
 }
