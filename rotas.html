@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rotas &amp; Pontos — TRama News</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --line: #e5e5ea;
+      --card-bg: #fafafa;
+      --green: #2e7d5b;
+      --green-bg: #eef7f2;
+      --green-border: #cde6d8;
+      --yellow: #9a6b16;
+      --yellow-bg: #fdf8eb;
+      --yellow-border: #efe0b4;
+      --red: #a63a3a;
+      --red-bg: #fcf0f0;
+      --red-border: #eccbcb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+    .masthead { text-align: center; padding: 8px 0 12px; }
+    .masthead h1 { font-size: clamp(24px, 4.5vw, 34px); font-weight: 600; letter-spacing: -0.02em; }
+    .masthead p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    nav {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 10px 0; font-size: 13px;
+    }
+    nav a { color: var(--text); text-decoration: none; }
+    nav a.active, nav a:hover { color: var(--green); font-weight: 600; }
+
+    .section { margin-bottom: 32px; }
+    .section-label {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px;
+    }
+
+    .card {
+      border: 1px solid var(--line); border-radius: 12px;
+      padding: 16px 18px; margin-bottom: 12px; background: #fff;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+    }
+    .card.red { background: var(--red-bg); border-color: var(--red-border); }
+    .card.yellow { background: var(--yellow-bg); border-color: var(--yellow-border); }
+    .card.green { background: var(--green-bg); border-color: var(--green-border); }
+
+    .card-info h3 { font-size: 15px; font-weight: 600; margin-bottom: 3px; }
+    .card.red h3 { color: var(--red); }
+    .card.yellow h3 { color: var(--yellow); }
+    .card.green h3 { color: var(--green); }
+    .card-info p { font-size: 13px; color: var(--muted); }
+    .coords { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: var(--muted); margin-top: 4px; display: block; }
+
+    .map-btn {
+      border: 1px solid var(--line); background: #fff; color: var(--text);
+      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 500;
+      text-decoration: none; white-space: nowrap;
+    }
+    .map-btn:hover { border-color: var(--text); }
+
+    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="masthead">
+        <h1>Rotas &amp; Pontos de Referência</h1>
+        <p>Keila · Portos · Aeroportos · Zonas de Atenção (links diretos para Google Maps)</p>
+      </div>
+      <nav>
+        <a href="index.html">Capa</a>
+        <a href="rotas.html" class="active">Rotas &amp; Pontos</a>
+        <a href="links.html">Câmeras &amp; Links</a>
+        <a href="sos.html">SOS &amp; Wi-Fi</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="section-label">Ponto de Origem</div>
+      <div class="card green">
+        <div class="card-info">
+          <h3>Casa em Keila (Base)</h3>
+          <p>~25–30 km a oeste de Tallinn. Retaguarda oeste — saída direta para o mar (norte/oeste) ou sul (Letônia).</p>
+          <span class="coords">59.29989, 24.42400</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.29989,24.42400" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Zonas de Atenção / Evitar em Cenário de Crise</div>
+      <div class="card red">
+        <div class="card-info">
+          <h3>Base Aérea de Ämari (Evitar)</h3>
+          <p>13–15 km a sudoeste de Keila. Principal base aérea da OTAN no país. Nunca sair sentido Vasalemma/Rummu.</p>
+          <span class="coords">59.26222, 24.21861</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.26222,24.21861" target="_blank" rel="noopener">Ver no Maps</a>
+      </div>
+      <div class="card yellow">
+        <div class="card-info">
+          <h3>Terminal de Gás de Paldiski / Balticconnector</h3>
+          <p>~20 km a noroeste de Keila. Infraestrutura crítica de energia.</p>
+          <span class="coords">59.38523, 24.07337</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.38523,24.07337" target="_blank" rel="noopener">Ver no Maps</a>
+      </div>
+      <div class="card yellow">
+        <div class="card-info">
+          <h3>Torre de TV de Tallinn (Teletorn) &amp; Levira</h3>
+          <p>Centro de transmissão 4G/5G e fibra óptica do norte da Estônia.</p>
+          <span class="coords">59.47121, 24.88750</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.47121,24.88750" target="_blank" rel="noopener">Ver no Maps</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Portos &amp; Marinas (Saída Marítima)</div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Marina de Lohusalu (Saída discreta — 15 min)</h3>
+          <p>15 km ao norte de Keila. Ponto mais próximo para barco/táxi aquático direto para a Finlândia (Hanko/Porkkala).</p>
+          <span class="coords">59.40389, 24.20556</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.40389,24.20556" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Porto de Tallinn / Vanasadam (Balsa → Helsinque)</h3>
+          <p>~28 km de Keila. Travessia ~2h (Tallink Silja, Viking Line, Eckerö Line). Várias saídas diárias.</p>
+          <span class="coords">59.44389, 24.76111</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.44389,24.76111" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Porto de Paldiski Sul / Lõunasadam (DFDS → Suécia)</h3>
+          <p>~22 km a oeste de Keila. Balsa noturna ~10h para Kapellskär (norte de Estocolmo), fugindo do trânsito de Tallinn.</p>
+          <span class="coords">59.32750, 24.07389</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.32750,24.07389" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Porto de Dirhami (Noroeste isolado)</h3>
+          <p>~65 km de Keila. Marina livre de gelo na maior parte do inverno.</p>
+          <span class="coords">59.21028, 23.50139</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.21028,23.50139" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Trem, Aeroportos &amp; Apoio Fora da Estônia</div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Estação de Trem de Keila (Elron)</h3>
+          <p>Ligação ferroviária direta Keila → Tallinn (~35 min) caso as estradas travem.</p>
+          <span class="coords">59.30528, 24.42389</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.30528,24.42389" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Aeroporto de Tallinn (TLL)</h3>
+          <p>~30 km de Keila. Principal aeroporto internacional da Estônia.</p>
+          <span class="coords">59.41333, 24.83278</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.41333,24.83278" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Aeroporto de Riga (RIX — Letônia / Plano B Aéreo)</h3>
+          <p>~315 km de Keila pela E67 (Via Baltica). Maior hub aéreo do Báltico.</p>
+          <span class="coords">56.92361, 23.97111</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=56.92361,23.97111" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Fronteira Budzisko / Suwałki (Polônia)</h3>
+          <p>Gargalo terrestre da Via Baltica (E67) entre Lituânia e Polônia.</p>
+          <span class="coords">54.28361, 23.11694</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=54.28361,23.11694" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+      <div class="card">
+        <div class="card-info">
+          <h3>Porto de Hanko (Finlândia — Itäsatama)</h3>
+          <p>Ponto mais próximo na Finlândia (~65 km em linha reta de Paldiski/Keila).</p>
+          <span class="coords">59.82139, 22.91250</span>
+        </div>
+        <a class="map-btn" href="https://www.google.com/maps?q=59.82139,22.91250" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+    </section>
+
+    <footer>Edição privada familiar · Dados do caderno Projeto Natal Estonia 2026 - Traminhas</footer>
+  </div>
+</body>
+</html>

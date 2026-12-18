@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Câmeras &amp; Links — TRama News</title>
+  <style>
+    :root {
+      --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --green: #2e7d5b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5; padding: 20px 16px 60px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+    .masthead { text-align: center; padding: 8px 0 12px; }
+    .masthead h1 { font-size: clamp(24px, 4.5vw, 34px); font-weight: 600; letter-spacing: -0.02em; }
+    .masthead p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    nav {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 10px 0; font-size: 13px;
+    }
+    nav a { color: var(--text); text-decoration: none; }
+    nav a.active, nav a:hover { color: var(--green); font-weight: 600; }
+
+    .section { margin-bottom: 28px; }
+    .section-label {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px;
+    }
+    .link-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .link-card {
+      border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+      text-decoration: none; color: var(--text); background: #fff;
+    }
+    .link-card:hover { border-color: var(--green); }
+    .link-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+    .link-card p { font-size: 12px; color: var(--muted); }
+    .badge {
+      display: inline-block; font-size: 10px; font-weight: 600; color: var(--muted);
+      border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-top: 8px;
+    }
+    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="masthead">
+        <h1>Câmeras, Fronteiras &amp; Fontes</h1>
+        <p>Links curados para consulta direta sem ruído</p>
+      </div>
+      <nav>
+        <a href="index.html">Capa</a>
+        <a href="rotas.html">Rotas &amp; Pontos</a>
+        <a href="links.html" class="active">Câmeras &amp; Links</a>
+        <a href="sos.html">SOS &amp; Wi-Fi</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="section-label">Oficiais &amp; Transporte (Estônia)</div>
+      <div class="link-grid">
+        <a class="link-card" href="https://www.olevalmis.ee/en" target="_blank" rel="noopener">
+          <h3>Ole valmis! (Defesa Civil)</h3>
+          <p>Alertas oficiais e orientações do governo estoniano.</p>
+          <span class="badge">Oficial Estônia</span>
+        </a>
+        <a class="link-card" href="https://airport.ee/en/" target="_blank" rel="noopener">
+          <h3>Aeroporto de Tallinn (TLL)</h3>
+          <p>Status em tempo real de chegadas e partidas.</p>
+          <span class="badge">Aviação</span>
+        </a>
+        <a class="link-card" href="https://tarktee.ee/en" target="_blank" rel="noopener">
+          <h3>Tark Tee (Estradas &amp; Câmeras)</h3>
+          <p>Mapa oficial de rodovias e câmeras ao vivo da Estônia.</p>
+          <span class="badge">Câmeras / Trânsito</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Estônia, Polônia, Ucrânia &amp; Rússia</div>
+      <div class="link-grid">
+        <a class="link-card" href="https://www.err.ee/en" target="_blank" rel="noopener">
+          <h3>ERR News</h3>
+          <p>Emissora pública da Estônia em inglês.</p>
+          <span class="badge">Estônia · Pública</span>
+        </a>
+        <a class="link-card" href="https://news.postimees.ee/" target="_blank" rel="noopener">
+          <h3>Postimees</h3>
+          <p>Um dos maiores jornais diários da Estônia.</p>
+          <span class="badge">Estônia</span>
+        </a>
+        <a class="link-card" href="https://notesfrompoland.com/" target="_blank" rel="noopener">
+          <h3>Notes from Poland</h3>
+          <p>Cobertura diária independente da Polônia em inglês.</p>
+          <span class="badge">Polônia</span>
+        </a>
+        <a class="link-card" href="https://tvpworld.com/" target="_blank" rel="noopener">
+          <h3>TVP World</h3>
+          <p>Canal internacional da TV pública polonesa.</p>
+          <span class="badge">Polônia · Estatal</span>
+        </a>
+        <a class="link-card" href="https://kyivindependent.com/" target="_blank" rel="noopener">
+          <h3>The Kyiv Independent</h3>
+          <p>Jornalismo ucraniano independente em inglês.</p>
+          <span class="badge">Ucrânia · Independente</span>
+        </a>
+        <a class="link-card" href="https://www.pravda.com.ua/eng/" target="_blank" rel="noopener">
+          <h3>Ukrainska Pravda</h3>
+          <p>Cobertura contínua do front e política ucraniana.</p>
+          <span class="badge">Ucrânia</span>
+        </a>
+        <a class="link-card" href="https://www.themoscowtimes.com/" target="_blank" rel="noopener">
+          <h3>The Moscow Times</h3>
+          <p>Imprensa independente sobre a Rússia (exilada).</p>
+          <span class="badge">Rússia · Independente</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">5 Jornais Europeus</div>
+      <div class="link-grid">
+        <a class="link-card" href="https://www.ft.com/" target="_blank" rel="noopener">
+          <h3>Financial Times</h3>
+          <p>Reino Unido · Análise geopolítica e econômica.</p>
+          <span class="badge">Reino Unido</span>
+        </a>
+        <a class="link-card" href="https://www.lemonde.fr/en/" target="_blank" rel="noopener">
+          <h3>Le Monde</h3>
+          <p>França · Edição internacional em inglês.</p>
+          <span class="badge">França</span>
+        </a>
+        <a class="link-card" href="https://www.spiegel.de/international/" target="_blank" rel="noopener">
+          <h3>Der Spiegel</h3>
+          <p>Alemanha · Cobertura europeia e defesa.</p>
+          <span class="badge">Alemanha</span>
+        </a>
+        <a class="link-card" href="https://www.politico.eu/" target="_blank" rel="noopener">
+          <h3>POLITICO Europe</h3>
+          <p>União Europeia / Bruxelas · Decisões da UE e OTAN.</p>
+          <span class="badge">Europa / Bruxelas</span>
+        </a>
+        <a class="link-card" href="https://www.euronews.com/" target="_blank" rel="noopener">
+          <h3>Euronews</h3>
+          <p>Cobertura pan-europeia contínua.</p>
+          <span class="badge">Pan-Europeu</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>Edição privada familiar · Atualização assistida por Constantino</footer>
+  </div>
+</body>
+</html>

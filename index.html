@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="TRama News" />
+  <title>TRama News — Edição Báltico</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --line: #e5e5ea;
+      --card-bg: #fafafa;
+      --accent: #2e7d5b;
+      --accent-bg: #eef7f2;
+      --accent-border: #cde6d8;
+    }
+
+    body[data-nivel="amarelo"] {
+      --accent: #9a6b16;
+      --accent-bg: #fdf8eb;
+      --accent-border: #efe0b4;
+    }
+
+    body[data-nivel="vermelho"] {
+      --accent: #a63a3a;
+      --accent-bg: #fcf0f0;
+      --accent-border: #eccbcb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+      padding: 18px 16px 60px;
+    }
+
+    .container { max-width: 1020px; margin: 0 auto; }
+
+    header { padding-bottom: 12px; margin-bottom: 18px; }
+
+    .top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .markets-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: flex-end;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .market-pill strong { color: var(--text); font-weight: 600; }
+
+    .masthead {
+      text-align: center;
+      padding: 18px 0 14px;
+    }
+
+    .masthead h1 {
+      font-family: "New York", Georgia, "Times New Roman", Times, serif;
+      font-size: clamp(34px, 6vw, 54px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.05;
+    }
+
+    .masthead .subtitle {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      border-top: 1px solid var(--text);
+      border-bottom: 2px solid var(--text);
+      padding: 9px 0;
+      margin-bottom: 22px;
+      font-size: 13px;
+    }
+
+    nav a { color: var(--text); text-decoration: none; padding: 2px 4px; }
+    nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
+
+    /* Semáforo pastel discreto */
+    .status-banner {
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .status-left { display: flex; align-items: center; gap: 12px; }
+    .status-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+    .status-text h2 { font-size: 15px; font-weight: 600; color: var(--accent); }
+    .status-text span { font-size: 12px; color: var(--muted); }
+
+    /* Grade principal estilo Folha / NYT */
+    .grid-main {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    @media (max-width: 760px) { .grid-main { grid-template-columns: 1fr; } }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .lead-list { list-style: none; }
+    .lead-list li {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .lead-list li:first-child { padding-top: 0; }
+    .lead-list li:last-child { border-bottom: none; }
+
+    .peso-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      border-radius: 4px;
+      padding: 1px 6px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    /* Editorial Dida (estilo Folha) */
+    .editorial-box {
+      border-left: 2px solid var(--line);
+      padding-left: 20px;
+    }
+
+    @media (max-width: 760px) {
+      .editorial-box { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 20px; }
+    }
+
+    .editorial-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #0b5cab;
+      line-height: 1.1;
+    }
+
+    .editorial-sub {
+      font-size: 12px;
+      color: #4f81b8;
+      margin-bottom: 12px;
+    }
+
+    .editorial-box p { font-size: 14px; color: var(--text); line-height: 1.65; }
+
+    .finance-card {
+      margin-top: 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .finance-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      padding: 4px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .finance-row:last-child { border-bottom: none; }
+    .finance-note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+    /* Capas dos Jornais */
+    .capas-section { margin-bottom: 32px; }
+    .capas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .capa-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 15px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s;
+    }
+    .capa-card:hover { border-color: var(--accent); }
+
+    .capa-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .capa-fonte {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .vies-badge {
+      font-size: 10px;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 1px 7px;
+      white-space: nowrap;
+    }
+
+    .capa-manchete {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .capa-meta { font-size: 11px; color: var(--muted); }
+
+    /* YouTube + Imagem Diária */
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      margin-bottom: 32px;
+    }
+    @media (max-width: 760px) { .media-grid { grid-template-columns: 1fr; } }
+
+    .yt-card {
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .yt-card:hover { border-color: var(--accent); }
+    .yt-canal { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .yt-titulo { font-size: 14px; font-weight: 500; margin-top: 2px; }
+
+    .perdas-box {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      background: var(--card-bg);
+    }
+    .perdas-box img {
+      width: 100%;
+      border-radius: 6px;
+      margin-top: 8px;
+      border: 1px solid var(--line);
+    }
+    .perdas-empty {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 18px 0;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+  </style>
+</head>
+<body data-nivel="verde">
+  <div class="container">
+    <header>
+      <div class="top-meta">
+        <div>
+          <span id="data-edicao">Carregando data...</span> · <span id="ultima-atualizacao"></span>
+        </div>
+        <div class="markets-top" id="markets-top"></div>
+      </div>
+
+      <div class="masthead">
+        <h1>TRama News</h1>
+        <p class="subtitle">Edição Báltico · Keila · Acompanhamento Estratégico &amp; Mercados</p>
+      </div>
+
+      <nav>
+        <a href="index.html" class="active">Capa</a>
+        <a href="rotas.html">Rotas &amp; Pontos</a>
+        <a href="links.html">Câmeras &amp; Links</a>
+        <a href="sos.html">SOS &amp; Wi-Fi</a>
+      </nav>
+    </header>
+
+    <section class="status-banner" id="status-banner">
+      <div class="status-left">
+        <div class="status-dot"></div>
+        <div class="status-text">
+          <h2 id="titulo-nivel">Carregando situação...</h2>
+          <span id="subtitulo-nivel">Semáforo de acompanhamento · filtro anti-pânico ativo</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-main">
+      <div>
+        <div class="section-label">O que importa hoje (por prioridade)</div>
+        <ul class="lead-list" id="resumo-dia"></ul>
+      </div>
+
+      <aside class="editorial-box">
+        <div class="editorial-title">editoriais</div>
+        <div class="editorial-sub">o que o dida pensa</div>
+        <p id="nota-dida">Carregando...</p>
+
+        <div class="finance-card">
+          <div class="section-label" style="margin-bottom:8px;">Radar Luxemburgo · Câmbio &amp; Bolsas</div>
+          <div id="finance-rows"></div>
+          <p class="finance-note" id="finance-note"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="capas-section">
+      <div class="section-label">Capas &amp; Manchetes Selecionadas</div>
+      <div class="capas-grid" id="capas-grid"></div>
+    </section>
+
+    <section class="media-grid">
+      <div>
+        <div class="section-label">YouTube · 3 Análises do Dia</div>
+        <div id="yt-list"></div>
+      </div>
+
+      <div>
+        <div class="section-label">Quadro Diário · Perdas Reportadas</div>
+        <div class="perdas-box" id="perdas-box"></div>
+      </div>
+    </section>
+
+    <footer>
+      TRama News · Uso exclusivo da família (Keila · Luxemburgo · Brasil) · Atualizado via <code>dados.json</code>
+    </footer>
+  </div>
+
+  <script>
+    const labelsNivel = {
+      verde: 'Rotina normal · Sem alertas civis ou aéreos',
+      amarelo: 'Observação estratégica · Sem risco imediato para a viagem',
+      vermelho: 'Atenção redobrada · Consultar Rotas & SOS'
+    };
+
+    fetch('dados.json?v=' + Date.now())
+      .then(r => r.json())
+      .then(d => {
+        document.body.setAttribute('data-nivel', d.nivel || 'verde');
+        document.getElementById('data-edicao').textContent = d.data_edicao || '';
+        document.getElementById('ultima-atualizacao').textContent = 'Atualizado: ' + (d.ultima_atualizacao || '');
+        document.getElementById('titulo-nivel').textContent = d.titulo_nivel || '';
+        document.getElementById('subtitulo-nivel').textContent = labelsNivel[d.nivel] || '';
+        document.getElementById('nota-dida').textContent = d.nota_dida || '';
+
+        // Mercados no topo e no card
+        const mTop = document.getElementById('markets-top');
+        const fRows = document.getElementById('finance-rows');
+        mTop.innerHTML = '';
+        fRows.innerHTML = '';
+        (d.mercados || []).forEach((m, idx) => {
+          if (idx < 4) {
+            const sp = document.createElement('span');
+            sp.className = 'market-pill';
+            sp.innerHTML = `<strong>${m.nome}</strong> ${m.valor}`;
+            mTop.appendChild(sp);
+          }
+          const row = document.createElement('div');
+          row.className = 'finance-row';
+          row.innerHTML = `<span>${m.nome}</span><strong>${m.valor}</strong>`;
+          fRows.appendChild(row);
+        });
+        document.getElementById('finance-note').textContent = d.nota_mercados || '';
+
+        // Resumo do dia
+        const ul = document.getElementById('resumo-dia');
+        ul.innerHTML = '';
+        (d.resumo_dia || []).forEach(item => {
+          const li = document.createElement('li');
+          if (typeof item === 'string') {
+            li.textContent = item;
+          } else {
+            li.innerHTML = (item.peso ? `<span class="peso-tag">${item.peso}</span>` : '') + item.texto;
+          }
+          ul.appendChild(li);
+        });
+
+        // Capas dos jornais
+        const grid = document.getElementById('capas-grid');
+        grid.innerHTML = '';
+        (d.capas || []).forEach(c => {
+          const a = document.createElement('a');
+          a.className = 'capa-card';
+          a.href = c.url || '#';
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.innerHTML = `
+            <div>
+              <div class="capa-top">
+                <span class="capa-fonte">${c.fonte || ''}</span>
+                ${c.vies ? `<span class="vies-badge">${c.vies}</span>` : ''}
+              </div>
+              <div class="capa-manchete">${c.manchete || ''}</div>
+            </div>
+            <div class="capa-meta">${c.hora || ''}</div>
+          `;
+          grid.appendChild(a);
+        });
+
+        // YouTube (3 canais)
+        const yt = document.getElementById('yt-list');
+        yt.innerHTML = '';
+        (d.youtube || []).forEach(v => {
+          const a = document.createElement('a');
+          a.className = 'yt-card';
+          a.href = v.url || '#';
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.innerHTML = `
+            <div class="yt-canal">${v.canal || ''}</div>
+            <div class="yt-titulo">${v.titulo || ''}</div>
+          `;
+          yt.appendChild(a);
+        });
+
+        // Imagem diária de perdas
+        const pb = document.getElementById('perdas-box');
+        if (d.imagem_perdas && d.imagem_perdas.img_url) {
+          pb.innerHTML = `
+            <div style="font-size:12px;font-weight:600;">${d.imagem_perdas.titulo || 'Resumo visual diário'}</div>
+            <a href="${d.imagem_perdas.fonte_url || '#'}" target="_blank" rel="noopener">
+              <img src="${d.imagem_perdas.img_url}" alt="Quadro diário" />
+            </a>
+            <div style="font-size:11px;color:var(--muted);margin-top:6px;">${d.imagem_perdas.legenda || ''}</div>
+          `;
+        } else {
+          pb.innerHTML = `<div class="perdas-empty">${(d.imagem_perdas && d.imagem_perdas.legenda) || 'Espaço reservado para o quadro visual diário assim que definirmos o link direto do canal.'}</div>`;
+        }
+      })
+      .catch(() => {
+        document.getElementById('titulo-nivel').textContent = 'Não foi possível carregar dados.json';
+      });
+  </script>
+</body>
+</html>

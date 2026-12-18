@@ -1,0 +1,124 @@
+{
+  "data_edicao": "Sexta-feira, 18 de dezembro de 2026",
+  "ultima_atualizacao": "18/12/2026 · 06:25 (BRT)",
+  "nivel": "verde",
+  "titulo_nivel": "Rotina normal em Keila e Tallinn · Fronteiras terrestres com a Rússia fechadas preventivamente",
+  "mercados": [
+    { "nome": "EUR/BRL", "valor": "R$ 6,11" },
+    { "nome": "USD/BRL", "valor": "R$ 5,72" },
+    { "nome": "Euro Stoxx 50", "valor": "6.020 pts" },
+    { "nome": "S&P 500", "valor": "6.974 pts" },
+    { "nome": "Ibovespa", "valor": "165.026 pts" }
+  ],
+  "nota_mercados": "Euro firme frente ao Real (faixa R$ 6,07–6,16); bolsas europeias estáveis e S&P 500 sustentado por tecnologia.",
+  "resumo_dia": [
+    {
+      "peso": "Estônia",
+      "texto": "Estônia mantém fechadas todas as 5 travessias terrestres com a Rússia (medida preventiva iniciada em 01/12 contra sabotagem) e apresentou plano de defesa de €27 bi (2026–2035). Aeroporto de Tallinn (TLL) e vida civil em Keila operam normalmente."
+    },
+    {
+      "peso": "Báltico / OTAN",
+      "texto": "Ministros do Interior dos países do Mar Báltico reuniram-se em Tallinn (17/12) para acelerar troca de inteligência contra ações híbridas; foco é prevenção e controle."
+    },
+    {
+      "peso": "Rússia / Ucrânia",
+      "texto": "Comando militar estoniano classificou relatórios recentes do Kremlin sobre avanços na Ucrânia como encenação política, sem impacto direto na segurança de viagem na Estônia."
+    }
+  ],
+  "nota_dida": "Estou acompanhando tudo de longe com a cabeça fria. A Estônia fechou as fronteiras terrestres com a Rússia por precaução contra sabotagem e fez reunião em Tallinn justamente para manter a rotina civil tranquila. Os voos em Tallinn seguem normais. Aproveitem Keila em paz — qualquer mudança real eu aviso aqui.",
+  "capas": [
+    {
+      "fonte": "ERR News",
+      "vies": "Estônia · Oficial",
+      "manchete": "Ministros do Báltico se reúnem em Tallinn e reforçam cooperação contra ameaças híbridas.",
+      "hora": "Estônia · Prioridade 1",
+      "url": "https://www.err.ee/en"
+    },
+    {
+      "fonte": "Postimees",
+      "vies": "Estônia",
+      "manchete": "Fechamento preventivo das fronteiras terrestres com a Rússia segue em vigor sem incidentes em Tallinn ou Keila.",
+      "hora": "Estônia · Prioridade 1",
+      "url": "https://news.postimees.ee/"
+    },
+    {
+      "fonte": "The Baltic Times",
+      "vies": "Báltico",
+      "manchete": "Plano de defesa estoniano de €27 bilhões prioriza drones e defesa aérea multicamadas até 2035.",
+      "hora": "Estônia · Prioridade 1",
+      "url": "https://www.baltictimes.com/"
+    },
+    {
+      "fonte": "Delfi Ekspress",
+      "vies": "Estônia",
+      "manchete": "Chanceler da Justiça debate limites legais do fechamento total das travessias terrestres.",
+      "hora": "Estônia · Prioridade 1",
+      "url": "https://ekspress.delfi.ee/"
+    },
+    {
+      "fonte": "TVP World",
+      "vies": "Polônia / Europa",
+      "manchete": "Países do Báltico e Polônia alinham postura conjunta para segurança marítima e aérea regional.",
+      "hora": "Polônia / OTAN · Prioridade 2",
+      "url": "https://tvpworld.com/"
+    },
+    {
+      "fonte": "YLE News",
+      "vies": "Finlândia",
+      "manchete": "Integração nórdica e monitoramento do Golfo da Finlândia seguem sem alteração para balsas Tallinn–Helsinque.",
+      "hora": "Nórdicos · Prioridade 4",
+      "url": "https://yle.fi/news"
+    },
+    {
+      "fonte": "Kyiv Independent",
+      "vies": "Ucrânia",
+      "manchete": "Cobertura diária do front na Ucrânia e apoio europeu de defesa aérea.",
+      "hora": "Ucrânia · Prioridade 5",
+      "url": "https://kyivindependent.com/"
+    },
+    {
+      "fonte": "Reuters",
+      "vies": "Global · EUA",
+      "manchete": "Mercados europeus e política do BCE encerram a semana com estabilidade.",
+      "hora": "Global",
+      "url": "https://www.reuters.com/"
+    },
+    {
+      "fonte": "The New York Times",
+      "vies": "EUA",
+      "manchete": "Acompanhamento de Washington sobre segurança europeia e mercados globais.",
+      "hora": "Global",
+      "url": "https://www.nytimes.com/"
+    },
+    {
+      "fonte": "The Moscow Times",
+      "vies": "Independente",
+      "manchete": "Impactos econômicos internos na Rússia e reações diplomáticas no fim de ano.",
+      "hora": "Rússia · Contexto",
+      "url": "https://www.themoscowtimes.com/"
+    }
+  ],
+  "youtube": [
+    {
+      "canal": "TVP World",
+      "titulo": "Cobertura Báltico, Polônia e segurança no Leste Europeu",
+      "url": "https://www.youtube.com/@TVPWorld"
+    },
+    {
+      "canal": "Professor HOC",
+      "titulo": "Análise geopolítica diária (Brasil / Cenário Global)",
+      "url": "https://www.youtube.com/@ProfessorHOC"
+    },
+    {
+      "canal": "Greg Terry Experience",
+      "titulo": "Resumo diário da situação Ucrânia–Rússia",
+      "url": "https://www.youtube.com/@GregTerryExperience"
+    }
+  ],
+  "imagem_perdas": {
+    "titulo": "Quadro Diário de Perdas",
+    "img_url": "",
+    "fonte_url": "",
+    "legenda": "Me passe o link/nome do canal ou conta do X que gera essa imagem todo dia para eu plugar aqui."
+  }
+}
