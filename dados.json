@@ -1,135 +1,165 @@
 {
-  "data_edicao": "Sexta-feira, 18 de dezembro de 2026",
-  "ultima_atualizacao": "18/12/2026 · 11:25 (BRT)",
+  "data_edicao": "Sábado, 19 de dezembro de 2026",
+  "ultima_atualizacao": "19/12/2026 · 13:05 (BRT)",
   "nivel": "verde",
-  "titulo_nivel": "Rotina normal em Keila e Tallinn · Fronteiras terrestres com a Rússia fechadas preventivamente",
+  "titulo_nivel": "Rotina normal em Keila e Tallinn · Segurança reforçada nas fronteiras e no Mar Báltico",
   "mercados": [
-    { "nome": "EUR/BRL", "valor": "R$ 6,11" },
-    { "nome": "USD/BRL", "valor": "R$ 5,72" },
-    { "nome": "Euro Stoxx 50", "valor": "6.020 pts" },
-    { "nome": "S&P 500", "valor": "6.974 pts" },
-    { "nome": "Ibovespa", "valor": "165.026 pts" }
+    {
+      "nome": "EUR/BRL",
+      "valor": "R$ 6,09",
+      "variacao": "-0,33%",
+      "tendencia": "down",
+      "serie": [6.14, 6.13, 6.11, 6.10, 6.09]
+    },
+    {
+      "nome": "USD/BRL",
+      "valor": "R$ 5,67",
+      "variacao": "-0,87%",
+      "tendencia": "down",
+      "serie": [5.75, 5.73, 5.72, 5.69, 5.67]
+    },
+    {
+      "nome": "Euro Stoxx 50",
+      "valor": "6.119,35",
+      "variacao": "+1,14%",
+      "tendencia": "up",
+      "serie": [5995, 6020, 6050, 6085, 6119]
+    },
+    {
+      "nome": "S&P 500",
+      "valor": "7.301,33",
+      "variacao": "+1,46%",
+      "tendencia": "up",
+      "serie": [6974, 7040, 7120, 7210, 7301]
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "165.061",
+      "variacao": "+0,02%",
+      "tendencia": "up",
+      "serie": [164800, 164950, 165026, 165040, 165061]
+    }
   ],
-  "nota_mercados": "Euro firme frente ao Real (faixa R$ 6,07–6,16); bolsas europeias estáveis e S&P 500 sustentado por tecnologia.",
+  "nota_mercados": "Fechamento de sexta (18/12): Euro e Dólar cederam frente ao Real; bolsas europeias e EUA encerraram a semana em alta.",
   "resumo_dia": [
     {
-      "peso": "Estônia",
-      "texto": "Estônia mantém fechadas todas as 5 travessias terrestres com a Rússia (medida preventiva iniciada em 01/12 contra sabotagem) e apresentou plano de defesa de €27 bi (2026–2035). Aeroporto de Tallinn (TLL) e vida civil em Keila operam normalmente."
+      "peso": "Prioridade 1 · Estônia + Rússia",
+      "texto": "Estônia mantém fechadas todas as travessias terrestres com a Rússia (medida preventiva contra sabotagem) e sediou reunião ministerial do Báltico para acelerar troca de inteligência. Aeroporto de Tallinn (TLL) e região de Keila funcionam normalmente."
     },
     {
-      "peso": "Báltico / OTAN",
-      "texto": "Ministros do Interior dos países do Mar Báltico reuniram-se em Tallinn (17/12) para acelerar troca de inteligência contra ações híbridas; foco é prevenção e controle."
+      "peso": "Prioridade 2 · Vizinhos (Finlândia / Báltico)",
+      "texto": "Serviço de inteligência finlandês (SUPO) alertou sobre tentativas russas de phishing contra servidores e inteligência dinamarquesa apontou atenção redobrada em Kaliningrado — monitoramento preventivo, sem risco civil imediato."
     },
     {
-      "peso": "Rússia / Ucrânia",
-      "texto": "Comando militar estoniano classificou relatórios recentes do Kremlin sobre avanços na Ucrânia como encenação política, sem impacto direto na segurança de viagem na Estônia."
+      "peso": "Prioridade 3 · Ucrânia / OTAN",
+      "texto": "Ucrânia segue com ataques de longo alcance contra logística russa enquanto países nórdicos, Polônia e Alemanha reforçam cooperação de defesa aérea e proteção contra guerra híbrida no Báltico."
     }
   ],
   "imagem_capa": {
-    "titulo": "Mapa OSINT de Rotas de Drones (DroneBomber · referência visual)",
+    "titulo": "Mapa OSINT de Rotas de Drones (DroneBomber · limpo)",
     "img_url": "img/mapa_dronebomber_2026-12-15.jpg",
     "fonte_url": "https://x.com/DrnBmbr",
-    "legenda": "Exemplo de mapeamento de trajetórias (@DrnBmbr · fonte OSINT ucraniana — leitura de contexto, longe da região do Báltico)."
+    "legenda": "Mapeamento de rotas (@DrnBmbr · fonte OSINT ucraniana — contexto distante da Estônia)."
   },
   "camera_capa": {
     "nome": "Aeroporto de Tallinn (TLL)",
-    "desc": "Acesso rápido à câmera ao vivo + 8 câmeras na aba Câmeras & Links",
+    "desc": "Abre direto na janela de monitoramento (+ 8 câmeras em Câmeras & Links)",
     "url": "https://webcamera24.com/pt/camera/estonia/tallinn-airport/"
   },
   "nota_dida": "Estou acompanhando tudo de longe com a cabeça fria. A Estônia fechou as fronteiras terrestres com a Rússia por precaução contra sabotagem e fez reunião em Tallinn justamente para manter a rotina civil tranquila. Os voos em Tallinn seguem normais. Aproveitem Keila em paz — qualquer mudança real eu aviso aqui.",
   "capas": [
     {
-      "fonte": "ISW · Study of War",
-      "vies": "Verificado · Análise",
-      "manchete": "Avaliação diária verificada sobre Rússia, Ucrânia e postura estratégica no Leste Europeu.",
-      "hora": "Referência Oficial",
-      "url": "https://understandingwar.org/analysis/russia-ukraine/"
-    },
-    {
       "fonte": "ERR News",
-      "vies": "Estônia · Oficial",
-      "manchete": "Ministros do Báltico se reúnem em Tallinn e reforçam cooperação contra ameaças híbridas.",
-      "hora": "Estônia · Prioridade 1",
+      "vies": "Estônia · Prioridade 1",
+      "manchete": "Países do Mar Báltico, Polônia e Alemanha integram inteligência contra sabotagens russas.",
+      "hora": "Estônia + Rússia",
       "url": "https://www.err.ee/en"
     },
     {
       "fonte": "Postimees",
-      "vies": "Estônia",
-      "manchete": "Fechamento preventivo das fronteiras terrestres com a Rússia segue em vigor sem incidentes em Tallinn ou Keila.",
-      "hora": "Estônia · Prioridade 1",
+      "vies": "Estônia · Prioridade 1",
+      "manchete": "Fronteiras terrestres com a Rússia seguem fechadas; rotina aérea e urbana em Tallinn sem alterações.",
+      "hora": "Estônia + Rússia",
       "url": "https://news.postimees.ee/"
     },
     {
       "fonte": "The Baltic Times",
-      "vies": "Báltico",
-      "manchete": "Plano de defesa estoniano de €27 bilhões prioriza drones e defesa aérea multicamadas até 2035.",
-      "hora": "Estônia · Prioridade 1",
+      "vies": "Báltico · Prioridade 1",
+      "manchete": "Plano de defesa estoniano de €27 bi reforça drones e defesa aérea multicamadas.",
+      "hora": "Estônia · Defesa",
       "url": "https://www.baltictimes.com/"
     },
     {
-      "fonte": "Delfi Ekspress",
-      "vies": "Estônia",
-      "manchete": "Chanceler da Justiça debate limites legais do fechamento total das travessias terrestres.",
-      "hora": "Estônia · Prioridade 1",
-      "url": "https://ekspress.delfi.ee/"
-    },
-    {
-      "fonte": "TVP World",
-      "vies": "Polônia / Europa",
-      "manchete": "Países do Báltico e Polônia alinham postura conjunta para segurança marítima e aérea regional.",
-      "hora": "Polônia / OTAN · Prioridade 2",
-      "url": "https://tvpworld.com/"
-    },
-    {
       "fonte": "YLE News",
-      "vies": "Finlândia",
-      "manchete": "Integração nórdica e monitoramento do Golfo da Finlândia seguem sem alteração para balsas Tallinn–Helsinque.",
-      "hora": "Nórdicos · Prioridade 4",
+      "vies": "Finlândia · Prioridade 2",
+      "manchete": "SUPO alerta sobre campanhas russas de phishing contra autoridades finlandesas.",
+      "hora": "Vizinhos · Finlândia",
       "url": "https://yle.fi/news"
     },
     {
+      "fonte": "TVP World",
+      "vies": "Polônia · Prioridade 2",
+      "manchete": "Avaliação de inteligência aponta foco no Mar Báltico e movimentações em Kaliningrado.",
+      "hora": "Vizinhos · Báltico",
+      "url": "https://tvpworld.com/"
+    },
+    {
+      "fonte": "ISW · Study of War",
+      "vies": "Verificado · Prioridade 3/4",
+      "manchete": "Moscou projeta narrativa de tensão na fronteira finlandesa enquanto OTAN mantém forças avançadas.",
+      "hora": "Análise Oficial",
+      "url": "https://understandingwar.org/analysis/russia-ukraine/"
+    },
+    {
       "fonte": "Kyiv Independent",
-      "vies": "Ucrânia",
-      "manchete": "Cobertura diária do front na Ucrânia e apoio europeu de defesa aérea.",
-      "hora": "Ucrânia · Prioridade 5",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Cobertura do front ucraniano e ataques contra alvos logísticos na Rússia.",
+      "hora": "Ucrânia",
       "url": "https://kyivindependent.com/"
     },
     {
+      "fonte": "Ukrainska Pravda",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Atualizações diárias de defesa aérea e cooperação europeia.",
+      "hora": "Ucrânia",
+      "url": "https://www.pravda.com.ua/eng/"
+    },
+    {
       "fonte": "Reuters",
-      "vies": "Global · EUA",
-      "manchete": "Mercados europeus e política do BCE encerram a semana com estabilidade.",
-      "hora": "Global",
+      "vies": "Global · Mercados",
+      "manchete": "S&P 500 e Euro Stoxx 50 fecham a sexta-feira em alta antes da semana de Natal.",
+      "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Impactos econômicos internos na Rússia e reações diplomáticas no fim de ano.",
+      "manchete": "Discurso de Moscou sobre Kaliningrado e reflexos econômicos de fim de ano.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
+  "youtube_embed": {
+    "video_id": "zEofpZaTXKU",
+    "canal": "Denys Davydov (Rodízio do dia)",
+    "titulo": "Update from Ukraine | Ukraine Hits Russia Hard! Gerasimov Warns of a Massive NATO Operation"
+  },
   "youtube": [
     {
-      "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "Análise do front e vídeo sobre a postura estratégica da Rússia",
-      "url": "https://x.com/CaptainDeny/status/2133720006785740920/video/1"
-    },
-    {
       "canal": "TVP World",
-      "titulo": "Cobertura Báltico, Polônia e segurança no Leste Europeu",
-      "url": "https://www.youtube.com/@TVPWorld"
+      "titulo": "“Putin's lies are confusing his own military,” says Amb. Herbs | Ukraine This Week",
+      "url": "https://www.youtube.com/watch?v=EdhG3lXM1fc"
     },
     {
       "canal": "Professor HOC",
-      "titulo": "Análise geopolítica diária (Brasil / Cenário Global)",
-      "url": "https://www.youtube.com/@ProfessorHOC"
+      "titulo": "Análise geopolítica diária no YouTube",
+      "url": "https://www.youtube.com/watch?v=1ARg5NSbbsQ"
     }
   ],
   "imagem_perdas": {
-    "titulo": "Quadro Diário · @DefenceU (18/12/2026)",
+    "titulo": "Quadro Diário · @DefenceU (card limpo)",
     "img_url": "img/perdas_defenceU_2026-12-18.jpg",
     "fonte_url": "https://x.com/DefenceU",
-    "legenda": "Arte oficial diária (@DefenceU · Estado-Maior da Ucrânia) — atualizado em 18/12/2026."
+    "legenda": "Arte oficial (@DefenceU · Estado-Maior da Ucrânia) recortada sem barra de tradução."
   }
 }
