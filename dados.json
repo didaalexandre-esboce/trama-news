@@ -55,6 +55,12 @@
       "texto": "Ucrânia segue com ataques de longo alcance contra logística russa enquanto países nórdicos, Polônia e Alemanha reforçam cooperação de defesa aérea e proteção contra guerra híbrida no Báltico."
     }
   ],
+  "fuga_capa": {
+    "titulo": "Operação Volta pra Casa · Keila → Luxemburgo (clique na imagem)",
+    "img_url": "img/capa_fuga_divertida.jpg",
+    "link": "fuga.html",
+    "legenda": "Toque na ilustração acima para abrir a página completa: vídeo curto explicando o infográfico, rotas de saída e áudio completo."
+  },
   "imagem_capa": {
     "titulo": "Mapa OSINT de Rotas de Drones (DroneBomber · limpo)",
     "img_url": "img/mapa_dronebomber_2026-12-15.jpg",

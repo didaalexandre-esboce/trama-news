@@ -492,6 +492,7 @@
       <nav>
         <a href="index.html" class="active">Capa</a>
         <a href="rotas.html">Rotas &amp; Pontos</a>
+        <a href="fuga.html">Contingência</a>
         <a href="links.html">Câmeras &amp; Links</a>
         <a href="sos.html">SOS &amp; Wi-Fi</a>
       </nav>
@@ -656,9 +657,20 @@
           ul.appendChild(li);
         });
 
-        // Foto / Mapa de destaque na capa + câmera rápida com modal
+        // Foto / Mapa de destaque na capa + card engraçado de fuga + câmera rápida
         const fWrap = document.getElementById('capa-foto-wrap');
         fWrap.innerHTML = '';
+        if (d.fuga_capa && d.fuga_capa.img_url) {
+          fWrap.innerHTML += `
+            <div class="capa-foto-box" style="margin-bottom:14px;">
+              <div class="section-label" style="margin-bottom:8px;">${d.fuga_capa.titulo || 'Plano de Contingência · Keila'}</div>
+              <a href="${d.fuga_capa.link || 'fuga.html'}">
+                <img src="${d.fuga_capa.img_url}" alt="Plano da Família — Clique para abrir" />
+              </a>
+              <div class="capa-foto-legenda">${d.fuga_capa.legenda || 'Clique na imagem para abrir o vídeo explicativo, o infográfico e o áudio completo.'}</div>
+            </div>
+          `;
+        }
         if (d.imagem_capa && d.imagem_capa.img_url) {
           fWrap.innerHTML += `
             <div class="capa-foto-box">

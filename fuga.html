@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="apple-touch-icon" href="img/icon-180.png" />
+  <title>Plano de Saída · Keila — TRama News</title>
+  <style>
+    :root {
+      --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea;
+      --green: #2e7d5b; --card-bg: #fafafa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55; padding: 20px 16px 60px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+    .masthead { text-align: center; padding: 8px 0 12px; }
+    .masthead h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(24px, 4.5vw, 34px); font-weight: 700; }
+    .masthead p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    nav {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 10px 0; font-size: 13px;
+    }
+    nav a { color: var(--text); text-decoration: none; }
+    nav a.active, nav a:hover { color: var(--green); font-weight: 600; }
+
+    .section { margin-bottom: 28px; }
+    .section-label {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 10px;
+    }
+    .card {
+      border: 1px solid var(--line); border-radius: 12px;
+      padding: 16px; background: var(--card-bg);
+    }
+    video {
+      width: 100%; border-radius: 8px; display: block; background: #000;
+    }
+    .infografico {
+      width: 100%; border-radius: 8px; border: 1px solid var(--line); display: block;
+    }
+    audio { width: 100%; margin-top: 8px; }
+    .quick-links {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px;
+    }
+    .btn {
+      border: 1px solid var(--text); color: var(--text); text-decoration: none;
+      padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      background: #fff;
+    }
+    .btn:hover { border-color: var(--green); color: var(--green); }
+    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="masthead">
+        <h1>Plano de Contingência · Keila</h1>
+        <p>Guia rápido visual + explicação em vídeo e áudio completo de apoio</p>
+      </div>
+      <nav>
+        <a href="index.html">Capa</a>
+        <a href="rotas.html">Rotas &amp; Pontos</a>
+        <a href="fuga.html" class="active">Contingência</a>
+        <a href="links.html">Câmeras &amp; Links</a>
+        <a href="sos.html">SOS &amp; Wi-Fi</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="section-label">1. Resumo em Vídeo (39 segundos · Infográfico explicado)</div>
+      <div class="card">
+        <video controls playsinline preload="metadata" poster="img/plano_evacuacao_keila.png">
+          <source src="media/explicacao_fuga_keila.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">2. Infográfico Completo (toque para abrir em tela cheia)</div>
+      <div class="card">
+        <a href="img/plano_evacuacao_keila.png" target="_blank" rel="noopener">
+          <img class="infografico" src="img/plano_evacuacao_keila.png" alt="Plano de Contingência e Evacuação: Keila" />
+        </a>
+        <div class="quick-links">
+          <a class="btn" href="rotas.html">Abrir Rotas &amp; Coordenadas no Maps →</a>
+          <a class="btn" href="sos.html">Abrir SOS &amp; Hotspot →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">3. Áudio Explicativo Completo (17 min · NotebookLM)</div>
+      <div class="card">
+        <p style="font-size:13px;color:var(--muted);margin-bottom:6px;">
+          Narrativa detalhada sobre as rotas de saída a partir de Keila (só carrega quando você der play):
+        </p>
+        <audio controls preload="none">
+          <source src="media/plano_evacuacao_estonia.m4a" type="audio/mp4" />
+        </audio>
+      </div>
+    </section>
+
+    <footer>
+      TRama News · Uso exclusivo da família · Preparado com calma e antecedência
+    </footer>
+  </div>
+</body>
+</html>
