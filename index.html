@@ -613,6 +613,7 @@
               <video controls playsinline preload="metadata" ${d.video_dida.poster ? `poster="${d.video_dida.poster}"` : ''}>
                 <source src="${d.video_dida.url}" type="video/mp4" />
               </video>
+              ${d.video_dida.link_completo ? `<div style="margin-top:8px;text-align:right;"><a href="${d.video_dida.link_completo}" target="_blank" rel="noopener" style="font-size:12px;font-weight:600;color:#0b5cab;text-decoration:none;">Assistir ao vídeo completo ↗</a></div>` : ''}
             </div>
           `;
         }
