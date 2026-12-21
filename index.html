@@ -753,9 +753,45 @@
           yt.appendChild(a);
         });
 
-        // Imagem diária de perdas
+        // Imagem ou gráfico limpo diário de perdas
         const pb = document.getElementById('perdas-box');
-        if (d.imagem_perdas && d.imagem_perdas.img_url) {
+        if (d.imagem_perdas && d.imagem_perdas.grafico_30d && d.imagem_perdas.grafico_30d.valores) {
+          const g = d.imagem_perdas.grafico_30d;
+          const vals = g.valores;
+          const min = Math.min(...vals) * 0.9, max = Math.max(...vals) * 1.05;
+          const W = 360, H = 140, padX = 10, padY = 14;
+          const pts = vals.map((v, i) => {
+            const x = padX + (i / (vals.length - 1)) * (W - padX * 2);
+            const y = H - padY - ((v - min) / (max - min)) * (H - padY * 2);
+            return `${x.toFixed(1)},${y.toFixed(1)}`;
+          }).join(' ');
+          const avgY = H - padY - ((g.media - min) / (max - min)) * (H - padY * 2);
+          pb.innerHTML = `
+            <div style="font-size:12px;font-weight:700;margin-bottom:8px;">${d.imagem_perdas.titulo || 'Baixas russas (30 dias)'}</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px;text-align:center;">
+              <div style="background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;">
+                <div style="font-size:10px;color:var(--muted);">Total 30 dias</div>
+                <div style="font-size:15px;font-weight:700;color:#a63a3a;">${g.total}</div>
+              </div>
+              <div style="background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;">
+                <div style="font-size:10px;color:var(--muted);">Média / dia</div>
+                <div style="font-size:15px;font-weight:700;color:var(--text);">${g.media_fmt}</div>
+              </div>
+              <div style="background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;">
+                <div style="font-size:10px;color:var(--muted);">Último (${g.ultima_data})</div>
+                <div style="font-size:15px;font-weight:700;color:var(--accent);">${g.ultimo_valor}</div>
+              </div>
+            </div>
+            <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px;display:block;">
+              <line x1="${padX}" y1="${avgY.toFixed(1)}" x2="${W-padX}" y2="${avgY.toFixed(1)}" stroke="#d98282" stroke-width="1.2" stroke-dasharray="4 3" />
+              <polyline fill="none" stroke="#2e7d5b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+            </svg>
+            <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:4px;">
+              <span>${g.data_inicio}</span><span>Média: ${g.media_fmt}/dia (linha tracejada)</span><span>${g.ultima_data}</span>
+            </div>
+            <div style="font-size:11px;color:var(--muted);margin-top:6px;">${d.imagem_perdas.legenda || ''}</div>
+          `;
+        } else if (d.imagem_perdas && d.imagem_perdas.img_url) {
           pb.innerHTML = `
             <div style="font-size:12px;font-weight:600;">${d.imagem_perdas.titulo || 'Resumo visual diário'}</div>
             <a href="${d.imagem_perdas.fonte_url || '#'}" target="_blank" rel="noopener">

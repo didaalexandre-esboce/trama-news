@@ -72,12 +72,11 @@
     "desc": "Câmeras CITA ao lado do aeroporto de Luxemburgo (+ 8 câmeras da Estônia/Rússia em Câmeras & Links)",
     "url": "https://cita.lu/fr/webcam/a1.html"
   },
-  "nota_dida": "Estou acompanhando tudo de longe com a cabeça fria. A Estônia fechou as fronteiras terrestres com a Rússia por precaução contra sabotagem e fez reunião em Tallinn justamente para manter a rotina civil tranquila. Os voos em Tallinn seguem normais. Aproveitem Keila em paz — qualquer mudança real eu aviso aqui.",
+  "nota_dida": "Olhem este vídeo de hoje: é a câmera da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) antes da divisa com Narva, na Estônia. É um resumo das últimas 24 horas — a cidade está completamente tranquila, rotina normal de fim de ano. Qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali. Tudo em paz — aproveitem o Natal em Keila tranquilos.",
   "video_dida": {
-    "titulo": "A reação da Polônia no caso dos mísseis que entraram em seu território",
-    "url": "media/editorialDom20122026.mp4",
-    "poster": "media/editorialDom20122026_poster.jpg",
-    "link_completo": "https://youtu.be/zoXLwSc2vbs?is=LN0GIpQycWG5JWYF"
+    "titulo": "Kingisepp (última cidade russa antes de Narva) · Resumo das últimas 24h",
+    "url": "media/kingisepp_24h.mp4",
+    "poster": "media/kingisepp_24h_poster.jpg"
   },
   "capas": [
     {
@@ -174,9 +173,16 @@
     }
   ],
   "imagem_perdas": {
-    "titulo": "Quadro Diário · @DefenceU (card limpo)",
-    "img_url": "img/perdas_defenceU_2026-12-18.jpg",
-    "fonte_url": "https://x.com/DefenceU",
-    "legenda": "Arte oficial (@DefenceU · Estado-Maior da Ucrânia) — última arte limpa salva."
+    "titulo": "Baixas Russas Diárias · Últimos 30 dias",
+    "legenda": "Fonte: Estado-Maior Ucraniano · Arte original: Levy Correia (20/11 a 19/12).",
+    "grafico_30d": {
+      "total": "63.777",
+      "media": 2126,
+      "media_fmt": "2.126",
+      "data_inicio": "20/11",
+      "ultima_data": "19/12",
+      "ultimo_valor": "1.718",
+      "valores": [2150, 1730, 2310, 2471, 1848, 2091, 2319, 2262, 2825, 2479, 2878, 2031, 1965, 2367, 2451, 2667, 2293, 2667, 1853, 1728, 2274, 2275, 1645, 1552, 2711, 1355, 1570, 1766, 1526, 1718]
+    }
   }
 }
