@@ -1,58 +1,58 @@
 {
-  "data_edicao": "Segunda-feira, 21 de dezembro de 2026",
-  "ultima_atualizacao": "21/12/2026 · 08:30 (BRT)",
+  "data_edicao": "Quarta-feira, 23 de dezembro de 2026",
+  "ultima_atualizacao": "23/12/2026 · 14:22 (BRT)",
   "nivel": "verde",
-  "titulo_nivel": "Rotina normal em Keila e Tallinn · Inteligência estoniana descarta ataque iminente; treinos aéreos da OTAN nesta semana",
+  "titulo_nivel": "Rotina normal em Keila e Tallinn · Controle reforçado no Aeroporto de Tallinn (TLL) sem impacto nos voos",
   "mercados": [
     {
       "nome": "EUR/BRL",
-      "valor": "R$ 6,06",
-      "variacao": "-0,49%",
+      "valor": "R$ 6,04",
+      "variacao": "-0,33%",
       "tendencia": "down",
-      "serie": [6.13, 6.11, 6.09, 6.07, 6.06]
+      "serie": [6.11, 6.09, 6.07, 6.06, 6.04]
     },
     {
       "nome": "USD/BRL",
-      "valor": "R$ 5,68",
-      "variacao": "+0,18%",
-      "tendencia": "up",
-      "serie": [5.73, 5.72, 5.69, 5.67, 5.68]
+      "valor": "R$ 5,66",
+      "variacao": "-0,35%",
+      "tendencia": "down",
+      "serie": [5.72, 5.69, 5.68, 5.67, 5.66]
     },
     {
       "nome": "Euro Stoxx 50",
-      "valor": "6.126,00",
-      "variacao": "+0,11%",
+      "valor": "6.235,45",
+      "variacao": "+0,90%",
       "tendencia": "up",
-      "serie": [6020, 6050, 6085, 6119, 6126]
+      "serie": [6050, 6119, 6126, 6180, 6235]
     },
     {
       "nome": "S&P 500",
-      "valor": "7.327,00",
-      "variacao": "+0,35%",
-      "tendencia": "up",
-      "serie": [7040, 7120, 7210, 7301, 7327]
+      "valor": "7.305,00",
+      "variacao": "-0,30%",
+      "tendencia": "down",
+      "serie": [7120, 7210, 7301, 7327, 7305]
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.061",
-      "variacao": "0,00%",
+      "valor": "166.000",
+      "variacao": "+0,57%",
       "tendencia": "up",
-      "serie": [164950, 165026, 165040, 165061, 165061]
+      "serie": [165026, 165061, 165200, 165500, 166000]
     }
   ],
-  "nota_mercados": "Abertura da semana de Natal: Euro recua para R$ 6,06 frente ao Real; bolsas nos EUA e Europa seguem firmes.",
+  "nota_mercados": "PTAX 23/12: Euro fechou a R$ 6,04 e Dólar a R$ 5,66; Euro Stoxx 50 subiu +0,90% antes do Natal e S&P 500 recuou leve (-0,30%).",
   "resumo_dia": [
     {
       "peso": "Prioridade 1 · Estônia + Rússia",
-      "texto": "Coronel Ants Kiviselg (chefe da Inteligência de Defesa da Estônia) afirmou à ERR que não há sinais de ataque russo à OTAN no curto prazo. A partir de hoje (21/12), caças da OTAN fazem treinos em baixa altitude e supersônicos sobre a Estônia — estrondos sônicos nesta semana são apenas exercícios programados."
+      "texto": "Fronteiras terrestres com a Rússia seguem fechadas preventivamente; parte do efetivo aduaneiro foi realocada para reforçar segurança e controle no Aeroporto de Tallinn (TLL), que segue operando normalmente para as festas de fim de ano."
     },
     {
-      "peso": "Prioridade 2 · Vizinhos (Polônia / Báltico)",
-      "texto": "Polônia frustrou tentativa de sabotagem incendiária ligada a recrutamento russo. Análises regionais apontam que movimentações russas em Kaliningrado têm foco em pressão retórica, sem risco civil imediato."
+      "peso": "Prioridade 2/3 · Ucrânia & Front",
+      "texto": "ISW aponta intensificação de ataques russos de longo alcance contra pontes sobre o rio Dnipro (como Kremenchuk), enquanto mapeamentos de dezembro indicam estagnação territorial russa e balanço positivo ucraniano na Operação Vivaldi."
     },
     {
-      "peso": "Prioridade 3 · Ucrânia / OTAN",
-      "texto": "Ucrânia atingiu novamente a Ponte de Kerch (20/12), fechando o trecho ferroviário. Chanceleres de Estônia, Letônia e Lituânia reforçaram pedido de defesa coletiva após incidentes com drones no Mar Negro."
+      "peso": "Prioridade 4 · OTAN & Europa",
+      "texto": "Segurança aérea e cooperação de inteligência no Báltico seguem ativas para o período de Natal, sem alterações para a rotina civil em Keila e Tallinn."
     }
   ],
   "fuga_capa": {
@@ -68,9 +68,9 @@
     "legenda": "Mapeamento de rotas (@DrnBmbr · fonte OSINT ucraniana — contexto distante da Estônia)."
   },
   "camera_capa": {
-    "nome": "Luxemburgo · A1 Aeroporto / Senningerberg",
-    "desc": "Câmeras CITA ao lado do aeroporto de Luxemburgo (+ 8 câmeras da Estônia/Rússia em Câmeras & Links)",
-    "url": "https://cita.lu/fr/webcam/a1.html"
+    "nome": "Aeroporto de Tallinn (TLL)",
+    "desc": "Câmera ao vivo em Tallinn (+ 8 câmeras e Luxemburgo A1 em Câmeras & Links)",
+    "url": "https://webcamera24.com/pt/camera/estonia/tallinn-airport/"
   },
   "nota_dida": "Olhem este vídeo de hoje: é a câmera da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) antes da divisa com Narva, na Estônia. É um resumo das últimas 24 horas — a cidade está completamente tranquila, rotina normal de fim de ano. Qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali. Tudo em paz — aproveitem o Natal em Keila tranquilos.",
   "video_dida": {
@@ -82,94 +82,94 @@
     {
       "fonte": "ERR News",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Caças da OTAN iniciam voos supersônicos de treinamento de Natal sobre a Estônia a partir de hoje.",
-      "hora": "Estônia · Aviso útil",
-      "url": "https://www.err.ee/en"
-    },
-    {
-      "fonte": "Ukrinform / ERR",
-      "vies": "Estônia · Prioridade 1",
-      "manchete": "Chefe da inteligência estoniana (Ants Kiviselg) descarta sinais de ataque russo à OTAN em breve.",
+      "manchete": "Efetivo aduaneiro realocado para reforçar controle no Aeroporto de Tallinn após fechamento das travessias terrestres.",
       "hora": "Estônia + Rússia",
       "url": "https://www.err.ee/en"
     },
     {
       "fonte": "Postimees",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Estônia conclui projeto de 10 anos de fortificação e infraestrutura na fronteira leste e rio Narva.",
+      "manchete": "Postos terrestres na fronteira leste seguem fechados; movimentação urbana e ferroviária interna normal para o Natal.",
       "hora": "Estônia · Fronteira",
       "url": "https://news.postimees.ee/"
     },
     {
-      "fonte": "Notes from Poland",
-      "vies": "Polônia · Prioridade 2",
-      "manchete": "Autoridades polonesas frustram plano de sabotagem incendiária atribuído à inteligência russa.",
-      "hora": "Vizinhos · Polônia",
-      "url": "https://notesfrompoland.com/"
+      "fonte": "The Baltic Times",
+      "vies": "Báltico · Prioridade 1/2",
+      "manchete": "Países bálticos mantêm vigilância contra ações híbridas durante o recesso de fim de ano.",
+      "hora": "Báltico",
+      "url": "https://www.baltictimes.com/"
     },
     {
       "fonte": "ISW · Study of War",
-      "vies": "Verificado · Prioridade 2/3",
-      "manchete": "Ataques ucranianos degradam logística na Crimeia; Moscou usa Kaliningrado como pressão psicológica.",
+      "vies": "Verificado · Prioridade 3",
+      "manchete": "Rússia mira pontes sobre o Dnipro (Kremenchuk) enquanto ISW detalha impacto da Operação Vivaldi em Donetsk.",
       "hora": "Análise Oficial",
       "url": "https://understandingwar.org/analysis/russia-ukraine/"
     },
     {
-      "fonte": "Ukrainska Pravda",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Trecho ferroviário da Ponte de Kerch fechado após novo ataque combinado com drones e mísseis.",
-      "hora": "Ucrânia",
-      "url": "https://www.pravda.com.ua/eng/"
-    },
-    {
       "fonte": "Kyiv Independent",
       "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Rússia intensifica ataques contra energia em Zaporizhzhia enquanto Kyiv mantém pressão logística.",
+      "manchete": "Balanço de fim de dezembro mostra avanço russo contido e foco em infraestrutura energética.",
       "hora": "Ucrânia",
       "url": "https://kyivindependent.com/"
     },
     {
+      "fonte": "Ukrainska Pravda",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Defesa aérea ucraniana atua contra ondas de drones e mísseis de longo alcance.",
+      "hora": "Ucrânia",
+      "url": "https://www.pravda.com.ua/eng/"
+    },
+    {
       "fonte": "TVP World",
-      "vies": "Polônia · Prioridade 4",
-      "manchete": "Países bálticos pedem reforço de defesa coletiva da OTAN após incidentes com drones no Mar Negro.",
-      "hora": "OTAN / Báltico",
+      "vies": "Polônia · Prioridade 2/4",
+      "manchete": "Polônia e aliados do flanco leste mantêm prontidão aérea e proteção contra sabotagens.",
+      "hora": "Polônia / OTAN",
       "url": "https://tvpworld.com/"
+    },
+    {
+      "fonte": "YLE News",
+      "vies": "Finlândia · Prioridade 2",
+      "manchete": "Travessias marítimas no Golfo da Finlândia operam regularmente para o Natal.",
+      "hora": "Nórdicos",
+      "url": "https://yle.fi/news"
     },
     {
       "fonte": "Reuters",
       "vies": "Global · Mercados",
-      "manchete": "Bolsas europeias e S&P 500 abrem a semana de Natal em leve alta com foco em tecnologia.",
+      "manchete": "Euro Stoxx 50 sobe +0,90% antes do feriado; S&P 500 recua leve pressionado por tecnologia.",
       "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Repercussão em Moscou após fechamento ferroviário na Crimeia e declarações sobre negociações.",
+      "manchete": "Pressões econômicas de fim de ano e balanço de custos da campanha militar na Rússia.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
   "youtube_embed": {
-    "video_id": "Bb_rmWslLfE",
-    "canal": "TVP World (Rodízio de hoje · 21/12)",
-    "titulo": "Explosions reported across Russia as Ukraine launches attacks | Morning Report"
+    "video_id": "Plj2OmRdEsw",
+    "canal": "Greg Terry Experience (Rodízio de hoje · 23/12)",
+    "titulo": "Massive Russian Strikes. Ukraine Hits Back. Something Is Missing at Kerch."
   },
   "youtube": [
     {
-      "canal": "Greg Terry Experience",
-      "titulo": "Ukraine CONFIRMS Kerch Bridge’s Final Destination WILL BE Bottom of the Sea",
-      "url": "https://www.youtube.com/watch?v=DOhPXFynEkY"
-    },
-    {
       "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "Update from Ukraine | Ukraine Hits Russia Hard!",
-      "url": "https://www.youtube.com/watch?v=zEofpZaTXKU"
+      "titulo": "Update from Ukraine | RUSSIAN GENERAL DOWN! Betrayed by His Own Officers!",
+      "url": "https://www.youtube.com/watch?v=yxpeBOE1xyI"
     },
     {
-      "canal": "UATV English",
-      "titulo": "In memory of \"Valkyrie\": documentary story",
-      "url": "https://www.youtube.com/watch?v=tBBISgO2FOU"
+      "canal": "Professor HOC",
+      "titulo": "TRUMP ESTÁ FAZENDO O MUNDO DESISTIR DAS ARMAS AMERICANAS?",
+      "url": "https://www.youtube.com/watch?v=G-YyMlC5MZ0"
+    },
+    {
+      "canal": "TVP World",
+      "titulo": "Cobertura diária Leste Europeu e Báltico",
+      "url": "https://www.youtube.com/@TVPWorld"
     }
   ],
   "imagem_perdas": {
