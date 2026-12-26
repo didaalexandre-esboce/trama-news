@@ -570,6 +570,7 @@
           <div id="finance-rows"></div>
           <p class="finance-note" id="finance-note"></p>
         </div>
+        <div id="painel-direita-slot"></div>
       </aside>
     </section>
 
@@ -756,17 +757,6 @@
             </div>
           `;
         }
-        if (d.painel_tempo_real && d.painel_tempo_real.url) {
-          fWrap.innerHTML += `
-            <div class="cam-capa-box" style="margin-top:14px;">
-              <div>
-                <div style="font-size:12px;font-weight:600;">${d.painel_tempo_real.titulo || 'Painel em Tempo Real · Leste Europeu'}</div>
-                <div style="font-size:11px;color:var(--muted);">${d.painel_tempo_real.desc || 'Monitoramento rápido e leve'}</div>
-              </div>
-              <a class="cam-capa-btn" href="${d.painel_tempo_real.url}" target="_blank" rel="noopener">Abrir painel ↗</a>
-            </div>
-          `;
-        }
         if (d.camera_capa && d.camera_capa.url) {
           const camBox = document.createElement('div');
           camBox.className = 'cam-capa-box';
@@ -788,6 +778,19 @@
           };
           camBox.appendChild(btn);
           fWrap.appendChild(camBox);
+        }
+
+        // Painel em tempo real na coluna da direita (embaixo do Radar Luxemburgo)
+        const pSlot = document.getElementById('painel-direita-slot');
+        pSlot.innerHTML = '';
+        if (d.painel_tempo_real && d.painel_tempo_real.url) {
+          pSlot.innerHTML = `
+            <a href="${d.painel_tempo_real.url}" target="_blank" rel="noopener" style="display:block;margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card-bg);text-decoration:none;color:inherit;">
+              ${d.painel_tempo_real.img_url ? `<img src="${d.painel_tempo_real.img_url}" alt="${d.painel_tempo_real.titulo || 'Painel em Tempo Real'}" style="width:100%;border-radius:6px;border:1px solid var(--line);display:block;margin-bottom:8px;" />` : ''}
+              <div style="font-size:12px;font-weight:600;color:var(--text);">${d.painel_tempo_real.titulo || 'Painel em Tempo Real'} ↗</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:2px;">${d.painel_tempo_real.desc || ''}</div>
+            </a>
+          `;
         }
 
         // Destaques visuais do dia

@@ -81,7 +81,8 @@
   ],
   "painel_tempo_real": {
     "titulo": "Monitor the Situation · Painel em Tempo Real",
-    "desc": "Painel leve e rápido para acompanhar o Leste Europeu em tempo real",
+    "desc": "Toque na imagem para abrir o mapa em tempo real do Leste Europeu",
+    "img_url": "img/painel_monitor_preview.jpg",
     "url": "https://monitor-the-situation.com/eastern-europe"
   },
   "camera_capa": null,
