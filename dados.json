@@ -67,16 +67,11 @@
     "fonte_url": "https://x.com/DrnBmbr",
     "legenda": "Mapeamento de rotas (@DrnBmbr · fonte OSINT ucraniana — contexto distante da Estônia)."
   },
-  "camera_capa": {
-    "nome": "Kingisepp · Bolshoy Bulvar (25 km da divisa)",
-    "desc": "Câmera ao vivo da rua principal na última cidade russa antes de Narva (+ câmeras em Câmeras & Links)",
-    "url": "https://cam-world.ru/pt/cams/kingisepp-bolshoy-bulvar-00000471"
-  },
-  "nota_dida": "Olhem este vídeo de hoje: é a câmera da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) antes da divisa com Narva, na Estônia. É um resumo das últimas 24 horas — a cidade está completamente tranquila, rotina normal de fim de ano. Qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali. Tudo em paz — aproveitem o Natal em Keila tranquilos.",
+  "camera_capa": null,
+  "nota_dida": "Esta câmera ao vivo é da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) a ~25 km da divisa com Narva, na Estônia. Serve como um termômetro simples: qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali — e como vocês podem ver ao vivo, a cidade segue tranquila. Tudo sob controle — aproveitem Keila em paz.",
   "video_dida": {
-    "titulo": "Kingisepp (última cidade russa antes de Narva) · Resumo das últimas 24h",
-    "url": "media/kingisepp_24h.mp4",
-    "poster": "media/kingisepp_24h_poster.jpg"
+    "titulo": "Câmera ao vivo · Kingisepp (25 km da divisa com Narva)",
+    "embed_url": "https://cam-world.ru/pt/cams/kingisepp-bolshoy-bulvar-00000471"
   },
   "capas": [
     {
