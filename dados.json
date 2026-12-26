@@ -79,6 +79,11 @@
       "legenda": "Árvore de Natal no centro de São Petersburgo iluminada em azul e amarelo (Carl Bildt / NEXTA)."
     }
   ],
+  "painel_tempo_real": {
+    "titulo": "Monitor the Situation · Painel em Tempo Real",
+    "desc": "Painel leve e rápido para acompanhar o Leste Europeu em tempo real",
+    "url": "https://monitor-the-situation.com/eastern-europe"
+  },
   "camera_capa": null,
   "nota_dida": "Esta câmera ao vivo é da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) a ~25 km da divisa com Narva, na Estônia. Serve como um termômetro simples: qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali — e como vocês podem ver ao vivo, a cidade segue tranquila. Tudo sob controle — aproveitem Keila em paz.",
   "video_dida": {
