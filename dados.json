@@ -62,11 +62,23 @@
     "legenda": "Toque na ilustração acima para abrir a página completa: vídeo curto explicando o infográfico, rotas de saída e áudio completo."
   },
   "imagem_capa": {
-    "titulo": "Mapa OSINT de Rotas de Drones (DroneBomber · limpo)",
-    "img_url": "img/mapa_dronebomber_2026-12-15.jpg",
-    "fonte_url": "https://x.com/DrnBmbr",
-    "legenda": "Mapeamento de rotas (@DrnBmbr · fonte OSINT ucraniana — contexto distante da Estônia)."
+    "titulo": "Mapa de Incursão de Drones na Rússia · 26/12 (Oko Gora)",
+    "img_url": "img/mapa_drones_2026-12-26.jpg",
+    "fonte_url": "https://x.com/oko_gora_tg",
+    "legenda": "Rotas dos drones ucranianos na noite de 25 para 26/12 rumo ao interior da Rússia (@oko_gora_tg)."
   },
+  "destaques_visuais": [
+    {
+      "titulo": "Polônia & Finlândia · Declaração Oficial (Defesa)",
+      "img_url": "img/polonia_finlandia_2026-12-26.png",
+      "legenda": "Ministro da Defesa da Polônia (@KosiniakKamysz): solidariedade total à Finlândia e reforço conjunto da ala leste da OTAN."
+    },
+    {
+      "titulo": "São Petersburgo · Árvore de Natal Hackeada",
+      "img_url": "img/arvore_spb_2026-12-26.jpg",
+      "legenda": "Árvore de Natal no centro de São Petersburgo iluminada em azul e amarelo (Carl Bildt / NEXTA)."
+    }
+  ],
   "camera_capa": null,
   "nota_dida": "Esta câmera ao vivo é da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) a ~25 km da divisa com Narva, na Estônia. Serve como um termômetro simples: qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali — e como vocês podem ver ao vivo, a cidade segue tranquila. Tudo sob controle — aproveitem Keila em paz.",
   "video_dida": {
@@ -168,16 +180,9 @@
     }
   ],
   "imagem_perdas": {
-    "titulo": "Baixas Russas Diárias · Últimos 30 dias",
-    "legenda": "Fonte: Estado-Maior Ucraniano · Arte original: Levy Correia (20/11 a 19/12).",
-    "grafico_30d": {
-      "total": "63.777",
-      "media": 2126,
-      "media_fmt": "2.126",
-      "data_inicio": "20/11",
-      "ultima_data": "19/12",
-      "ultimo_valor": "1.718",
-      "valores": [2150, 1730, 2310, 2471, 1848, 2091, 2319, 2262, 2825, 2479, 2878, 2031, 1965, 2367, 2451, 2667, 2293, 2667, 1853, 1728, 2274, 2275, 1645, 1552, 2711, 1355, 1570, 1766, 1526, 1718]
-    }
+    "titulo": "Quadro Diário · @DefenceU (26/12/2026)",
+    "img_url": "img/perdas_defenceU_2026-12-26.jpg",
+    "fonte_url": "https://x.com/DefenceU",
+    "legenda": "Arte oficial diária (@DefenceU · Estado-Maior da Ucrânia) — atualizado em 26/12/2026."
   }
 }

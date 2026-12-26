@@ -144,21 +144,17 @@
       justify-content: flex-start;
     }
 
-    .status-left { display: flex; align-items: center; gap: 12px; width: 100%; }
-    .status-dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+    .status-left { display: flex; align-items: center; width: 100%; }
     .status-text { flex: 1; text-align: center; }
     .status-text h2 { font-size: 15px; font-weight: 700; }
     .status-text span { font-size: 12px; font-weight: 500; opacity: 0.92; }
 
-    .faixa-vermelho.ativa .status-dot { background: #ffffff; }
     .faixa-vermelho.ativa .status-text h2,
     .faixa-vermelho.ativa .status-text span { color: #ffffff; }
 
-    .faixa-amarelo.ativa .status-dot { background: #1d1d1f; }
     .faixa-amarelo.ativa .status-text h2,
     .faixa-amarelo.ativa .status-text span { color: #1d1d1f; }
 
-    .faixa-verde.ativa .status-dot { background: #ffffff; }
     .faixa-verde.ativa .status-text h2,
     .faixa-verde.ativa .status-text span { color: #ffffff; }
 
@@ -349,6 +345,30 @@
       display: block;
       background: #fafafa;
     }
+
+    /* Destaques visuais (prints/fotos do dia) */
+    .destaques-section { margin-bottom: 28px; }
+    .destaques-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .destaque-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      background: var(--card-bg);
+    }
+    .destaque-card img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: #000;
+      display: block;
+    }
+    .destaque-card .capa-foto-legenda { margin-top: 8px; }
 
     /* Capas dos Jornais */
     .capas-section { margin-bottom: 32px; }
@@ -553,6 +573,11 @@
       </aside>
     </section>
 
+    <section class="destaques-section" id="destaques-section" style="display:none;">
+      <div class="section-label">Destaques Visuais &amp; Declarações do Dia</div>
+      <div class="destaques-grid" id="destaques-grid"></div>
+    </section>
+
     <section class="capas-section">
       <div class="section-label">Capas &amp; Manchetes Selecionadas</div>
       <div class="capas-grid" id="capas-grid"></div>
@@ -636,7 +661,6 @@
         faixaAtiva.classList.add('ativa');
         faixaAtiva.innerHTML = `
           <div class="status-left">
-            <div class="status-dot"></div>
             <div class="status-text">
               <h2>${d.titulo_nivel || ''}</h2>
               <span>${labelsNivel[nivel] || ''}</span>
@@ -753,6 +777,28 @@
           };
           camBox.appendChild(btn);
           fWrap.appendChild(camBox);
+        }
+
+        // Destaques visuais do dia
+        const dSec = document.getElementById('destaques-section');
+        const dGrid = document.getElementById('destaques-grid');
+        dGrid.innerHTML = '';
+        if (d.destaques_visuais && d.destaques_visuais.length > 0) {
+          dSec.style.display = 'block';
+          d.destaques_visuais.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'destaque-card';
+            div.innerHTML = `
+              <div style="font-size:12px;font-weight:600;margin-bottom:8px;">${item.titulo || ''}</div>
+              <a href="${item.img_url}" target="_blank" rel="noopener">
+                <img src="${item.img_url}" alt="${item.titulo || 'Destaque'}" />
+              </a>
+              <div class="capa-foto-legenda">${item.legenda || ''}</div>
+            `;
+            dGrid.appendChild(div);
+          });
+        } else {
+          dSec.style.display = 'none';
         }
 
         // Capas dos jornais
