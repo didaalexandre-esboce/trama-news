@@ -115,22 +115,42 @@
     nav a { color: var(--text); text-decoration: none; padding: 2px 4px; }
     nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
 
-    /* Semáforo pastel discreto */
-    .status-banner {
-      background: var(--accent-bg);
-      border: 1px solid var(--accent-border);
-      border-radius: 10px;
-      padding: 14px 18px;
+    /* Semáforo horizontal de 3 faixas (vermelho em cima, amarelo no meio, verde embaixo) */
+    .semaforo-stack {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
       margin-bottom: 26px;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
+      flex-direction: column;
     }
 
-    .status-left { display: flex; align-items: center; gap: 12px; }
+    .semaforo-faixa {
+      height: 10px;
+      transition: all 0.25s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .semaforo-faixa.faixa-vermelho { background: #f7d9d9; border-bottom: 1px solid #eccbcb; }
+    .semaforo-faixa.faixa-amarelo { background: #faecc8; border-bottom: 1px solid #efe0b4; }
+    .semaforo-faixa.faixa-verde { background: #d7eee1; }
+
+    .semaforo-faixa.ativa {
+      height: auto;
+      padding: 15px 20px;
+      justify-content: flex-start;
+    }
+
+    .semaforo-faixa.faixa-vermelho.ativa { background: #fcf0f0; }
+    .semaforo-faixa.faixa-amarelo.ativa { background: #fdf8eb; }
+    .semaforo-faixa.faixa-verde.ativa { background: #eef7f2; }
+
+    .status-left { display: flex; align-items: center; gap: 12px; width: 100%; }
     .status-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+    .status-text { flex: 1; text-align: center; }
     .status-text h2 { font-size: 15px; font-weight: 600; color: var(--accent); }
     .status-text span { font-size: 12px; color: var(--muted); }
 
@@ -498,14 +518,10 @@
       </nav>
     </header>
 
-    <section class="status-banner" id="status-banner">
-      <div class="status-left">
-        <div class="status-dot"></div>
-        <div class="status-text">
-          <h2 id="titulo-nivel">Carregando situação...</h2>
-          <span id="subtitulo-nivel">Semáforo de acompanhamento · filtro anti-pânico ativo</span>
-        </div>
-      </div>
+    <section class="semaforo-stack" id="status-banner">
+      <div class="semaforo-faixa faixa-vermelho" id="faixa-vermelho"></div>
+      <div class="semaforo-faixa faixa-amarelo" id="faixa-amarelo"></div>
+      <div class="semaforo-faixa faixa-verde" id="faixa-verde"></div>
     </section>
 
     <section class="grid-main">
@@ -598,11 +614,27 @@
     fetch('dados.json?v=' + Date.now())
       .then(r => r.json())
       .then(d => {
-        document.body.setAttribute('data-nivel', d.nivel || 'verde');
+        const nivel = ['vermelho', 'amarelo', 'verde'].includes(d.nivel) ? d.nivel : 'verde';
+        document.body.setAttribute('data-nivel', nivel);
         document.getElementById('data-edicao').textContent = d.data_edicao || '';
         document.getElementById('ultima-atualizacao').textContent = 'Atualizado: ' + (d.ultima_atualizacao || '');
-        document.getElementById('titulo-nivel').textContent = d.titulo_nivel || '';
-        document.getElementById('subtitulo-nivel').textContent = labelsNivel[d.nivel] || '';
+
+        ['vermelho', 'amarelo', 'verde'].forEach(n => {
+          const el = document.getElementById('faixa-' + n);
+          el.classList.remove('ativa');
+          el.innerHTML = '';
+        });
+        const faixaAtiva = document.getElementById('faixa-' + nivel);
+        faixaAtiva.classList.add('ativa');
+        faixaAtiva.innerHTML = `
+          <div class="status-left">
+            <div class="status-dot"></div>
+            <div class="status-text">
+              <h2>${d.titulo_nivel || ''}</h2>
+              <span>${labelsNivel[nivel] || ''}</span>
+            </div>
+          </div>
+        `;
         document.getElementById('nota-dida').textContent = d.nota_dida || '';
 
         const vSlot = document.getElementById('editorial-video-slot');
