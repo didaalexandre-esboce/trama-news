@@ -1,58 +1,58 @@
 {
-  "data_edicao": "Quarta-feira, 23 de dezembro de 2026",
-  "ultima_atualizacao": "23/12/2026 · 14:22 (BRT)",
-  "nivel": "verde",
-  "titulo_nivel": "Rotina normal em Keila e Tallinn · Controle reforçado no Aeroporto de Tallinn (TLL) sem impacto nos voos",
+  "data_edicao": "Sábado, 26 de dezembro de 2026",
+  "ultima_atualizacao": "26/12/2026 · 05:05 (BRT)",
+  "nivel": "amarelo",
+  "titulo_nivel": "Observação no Golfo da Finlândia · Rotina normal em Keila e Tallinn",
   "mercados": [
     {
       "nome": "EUR/BRL",
-      "valor": "R$ 6,04",
-      "variacao": "-0,33%",
-      "tendencia": "down",
-      "serie": [6.11, 6.09, 6.07, 6.06, 6.04]
+      "valor": "R$ 6,05",
+      "variacao": "+0,17%",
+      "tendencia": "up",
+      "serie": [6.09, 6.07, 6.06, 6.04, 6.05]
     },
     {
       "nome": "USD/BRL",
-      "valor": "R$ 5,66",
-      "variacao": "-0,35%",
+      "valor": "R$ 5,65",
+      "variacao": "-0,18%",
       "tendencia": "down",
-      "serie": [5.72, 5.69, 5.68, 5.67, 5.66]
+      "serie": [5.69, 5.68, 5.67, 5.66, 5.65]
     },
     {
       "nome": "Euro Stoxx 50",
-      "valor": "6.235,45",
-      "variacao": "+0,90%",
+      "valor": "6.257,20",
+      "variacao": "+0,25%",
       "tendencia": "up",
-      "serie": [6050, 6119, 6126, 6180, 6235]
+      "serie": [6119, 6126, 6180, 6235, 6257]
     },
     {
       "nome": "S&P 500",
-      "valor": "7.305,00",
-      "variacao": "-0,30%",
-      "tendencia": "down",
-      "serie": [7120, 7210, 7301, 7327, 7305]
+      "valor": "7.430,93",
+      "variacao": "+0,71%",
+      "tendencia": "up",
+      "serie": [7210, 7301, 7327, 7378, 7431]
     },
     {
       "nome": "Ibovespa",
-      "valor": "166.000",
-      "variacao": "+0,57%",
+      "valor": "166.987",
+      "variacao": "+0,63%",
       "tendencia": "up",
-      "serie": [165026, 165061, 165200, 165500, 166000]
+      "serie": [165061, 165200, 165500, 166000, 166987]
     }
   ],
-  "nota_mercados": "PTAX 23/12: Euro fechou a R$ 6,04 e Dólar a R$ 5,66; Euro Stoxx 50 subiu +0,90% antes do Natal e S&P 500 recuou leve (-0,30%).",
+  "nota_mercados": "Último fechamento pré-Natal (24/12): Euro em R$ 6,05, Dólar em R$ 5,65; S&P 500 (+0,71%), Euro Stoxx 50 (+0,25%) e Ibovespa (+0,63%) encerraram em alta.",
   "resumo_dia": [
     {
       "peso": "Prioridade 1 · Estônia + Rússia",
-      "texto": "Fronteiras terrestres com a Rússia seguem fechadas preventivamente; parte do efetivo aduaneiro foi realocada para reforçar segurança e controle no Aeroporto de Tallinn (TLL), que segue operando normalmente para as festas de fim de ano."
+      "texto": "Rotina civil e voos em Tallinn (TLL) seguem normais após o Natal. Fronteiras terrestres com a Rússia permanecem fechadas preventivamente, com fortificações concluídas ao longo do rio Narva."
     },
     {
-      "peso": "Prioridade 2/3 · Ucrânia & Front",
-      "texto": "ISW aponta intensificação de ataques russos de longo alcance contra pontes sobre o rio Dnipro (como Kremenchuk), enquanto mapeamentos de dezembro indicam estagnação territorial russa e balanço positivo ucraniano na Operação Vivaldi."
+      "peso": "Prioridade 2 · Vizinhos (Finlândia / Golfo)",
+      "texto": "Finlândia informou em 25/12 que o objeto abatido por seus caças em 23/12 era provavelmente um míssil russo Kh-101, e reportou nova suspeita de violação aérea perto de Porvoo (Golfo da Finlândia). Autoridades finlandesas descartaram ataque deliberado contra o país; OTAN condenou os incidentes."
     },
     {
-      "peso": "Prioridade 4 · OTAN & Europa",
-      "texto": "Segurança aérea e cooperação de inteligência no Báltico seguem ativas para o período de Natal, sem alterações para a rotina civil em Keila e Tallinn."
+      "peso": "Prioridade 3 · Ucrânia / OTAN",
+      "texto": "Trégua temporária de Natal (23–25/12) expirou com retomada de ataques aéreos entre Rússia e Ucrânia na madrugada de 25 para 26/12. Secretário-geral da OTAN (Mark Rutte) reforçou vigilância no flanco leste."
     }
   ],
   "fuga_capa": {
@@ -82,94 +82,94 @@
     {
       "fonte": "ERR News",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Efetivo aduaneiro realocado para reforçar controle no Aeroporto de Tallinn após fechamento das travessias terrestres.",
+      "manchete": "Fronteira terrestre leste segue fechada por precaução; rotina aérea e urbana em Tallinn normal no pós-Natal.",
       "hora": "Estônia + Rússia",
       "url": "https://www.err.ee/en"
     },
     {
-      "fonte": "Postimees",
-      "vies": "Estônia · Prioridade 1",
-      "manchete": "Postos terrestres na fronteira leste seguem fechados; movimentação urbana e ferroviária interna normal para o Natal.",
-      "hora": "Estônia · Fronteira",
-      "url": "https://news.postimees.ee/"
-    },
-    {
-      "fonte": "The Baltic Times",
-      "vies": "Báltico · Prioridade 1/2",
-      "manchete": "Países bálticos mantêm vigilância contra ações híbridas durante o recesso de fim de ano.",
-      "hora": "Báltico",
-      "url": "https://www.baltictimes.com/"
-    },
-    {
-      "fonte": "ISW · Study of War",
-      "vies": "Verificado · Prioridade 3",
-      "manchete": "Rússia mira pontes sobre o Dnipro (Kremenchuk) enquanto ISW detalha impacto da Operação Vivaldi em Donetsk.",
-      "hora": "Análise Oficial",
-      "url": "https://understandingwar.org/analysis/russia-ukraine/"
-    },
-    {
-      "fonte": "Kyiv Independent",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Balanço de fim de dezembro mostra avanço russo contido e foco em infraestrutura energética.",
-      "hora": "Ucrânia",
-      "url": "https://kyivindependent.com/"
-    },
-    {
-      "fonte": "Ukrainska Pravda",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Defesa aérea ucraniana atua contra ondas de drones e mísseis de longo alcance.",
-      "hora": "Ucrânia",
-      "url": "https://www.pravda.com.ua/eng/"
+      "fonte": "YLE News",
+      "vies": "Finlândia · Prioridade 2",
+      "manchete": "Finlândia confirma que alvo abatido por caças era provavelmente míssil Kh-101 e apura violação perto de Porvoo.",
+      "hora": "Vizinhos · Golfo da Finlândia",
+      "url": "https://yle.fi/news"
     },
     {
       "fonte": "TVP World",
       "vies": "Polônia · Prioridade 2/4",
-      "manchete": "Polônia e aliados do flanco leste mantêm prontidão aérea e proteção contra sabotagens.",
-      "hora": "Polônia / OTAN",
+      "manchete": "OTAN e UE condenam incidentes no espaço aéreo finlandês e mantêm prontidão aérea no flanco leste.",
+      "hora": "Vizinhos / OTAN",
       "url": "https://tvpworld.com/"
     },
     {
-      "fonte": "YLE News",
-      "vies": "Finlândia · Prioridade 2",
-      "manchete": "Travessias marítimas no Golfo da Finlândia operam regularmente para o Natal.",
-      "hora": "Nórdicos",
-      "url": "https://yle.fi/news"
+      "fonte": "Postimees",
+      "vies": "Estônia · Prioridade 1",
+      "manchete": "Fortificações no corredor do rio Narva concluídas enquanto autoridades acompanham segurança regional.",
+      "hora": "Estônia · Fronteira",
+      "url": "https://news.postimees.ee/"
+    },
+    {
+      "fonte": "ISW · Study of War",
+      "vies": "Verificado · Prioridade 3",
+      "manchete": "Fim da trégua de Natal expõe ausência de monitoramento efetivo; combates e ataques aéreos retomados.",
+      "hora": "Análise Oficial",
+      "url": "https://understandingwar.org/analysis/russia-ukraine/"
+    },
+    {
+      "fonte": "Ukrainska Pravda",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Infraestrutura em Kyiv sofre danos após retomada de ataques russos após o Natal.",
+      "hora": "Ucrânia",
+      "url": "https://www.pravda.com.ua/eng/"
+    },
+    {
+      "fonte": "Kyiv Independent",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Balanço de ataques pós-trégua e cobertura da defesa aérea ucraniana.",
+      "hora": "Ucrânia",
+      "url": "https://kyivindependent.com/"
+    },
+    {
+      "fonte": "The Guardian",
+      "vies": "Europa · Prioridade 4",
+      "manchete": "Kaja Kallas e Mark Rutte cobram firmeza após incidentes aéreos russos sobre o Golfo da Finlândia.",
+      "hora": "Europa / OTAN",
+      "url": "https://www.theguardian.com/world"
     },
     {
       "fonte": "Reuters",
       "vies": "Global · Mercados",
-      "manchete": "Euro Stoxx 50 sobe +0,90% antes do feriado; S&P 500 recua leve pressionado por tecnologia.",
+      "manchete": "S&P 500 e bolsas europeias encerraram véspera de Natal em alta antes do recesso.",
       "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Pressões econômicas de fim de ano e balanço de custos da campanha militar na Rússia.",
+      "manchete": "Moscou reporta interceptação de drones após término da pausa de Natal.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
   "youtube_embed": {
-    "video_id": "Plj2OmRdEsw",
-    "canal": "Greg Terry Experience (Rodízio de hoje · 23/12)",
-    "titulo": "Massive Russian Strikes. Ukraine Hits Back. Something Is Missing at Kerch."
+    "video_id": "TmoW2kmUlKo",
+    "canal": "TVP World (Rodízio de hoje · 26/12)",
+    "titulo": "Finland intercepts suspected Russian missile | World News Tonight"
   },
   "youtube": [
     {
+      "canal": "UATV English",
+      "titulo": "+1,200 km² and 73 settlements! The Ukrainian army TURNED THE FRONT AROUND in 2026",
+      "url": "https://www.youtube.com/watch?v=pPKYyKTG784"
+    },
+    {
       "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "Update from Ukraine | RUSSIAN GENERAL DOWN! Betrayed by His Own Officers!",
-      "url": "https://www.youtube.com/watch?v=yxpeBOE1xyI"
+      "titulo": "Update from Ukraine | Operation Vivaldi",
+      "url": "https://www.youtube.com/watch?v=ctWVj_rkOGg"
     },
     {
       "canal": "Professor HOC",
-      "titulo": "TRUMP ESTÁ FAZENDO O MUNDO DESISTIR DAS ARMAS AMERICANAS?",
-      "url": "https://www.youtube.com/watch?v=G-YyMlC5MZ0"
-    },
-    {
-      "canal": "TVP World",
-      "titulo": "Cobertura diária Leste Europeu e Báltico",
-      "url": "https://www.youtube.com/@TVPWorld"
+      "titulo": "Previsões para 2027: O ano mais importante da década",
+      "url": "https://www.youtube.com/watch?v=OWLRQhH1k_o"
     }
   ],
   "imagem_perdas": {
