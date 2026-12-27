@@ -1,8 +1,8 @@
 {
-  "data_edicao": "Sábado, 26 de dezembro de 2026",
-  "ultima_atualizacao": "26/12/2026 · 05:05 (BRT)",
+  "data_edicao": "Sábado, 26 de dezembro de 2026 · Edição da Noite",
+  "ultima_atualizacao": "26/12/2026 · 23:30 (BRT)",
   "nivel": "amarelo",
-  "titulo_nivel": "Observação no Golfo da Finlândia · Rotina normal em Keila e Tallinn",
+  "titulo_nivel": "Observação no Mar Báltico e Golfo da Finlândia · Rotina normal em Keila e Tallinn",
   "mercados": [
     {
       "nome": "EUR/BRL",
@@ -40,19 +40,19 @@
       "serie": [165061, 165200, 165500, 166000, 166987]
     }
   ],
-  "nota_mercados": "Último fechamento pré-Natal (24/12): Euro em R$ 6,05, Dólar em R$ 5,65; S&P 500 (+0,71%), Euro Stoxx 50 (+0,25%) e Ibovespa (+0,63%) encerraram em alta.",
+  "nota_mercados": "Último fechamento (24/12 · fim de semana): Euro em R$ 6,05, Dólar em R$ 5,65; S&P 500 (+0,71%), Euro Stoxx 50 (+0,25%) e Ibovespa (+0,63%) em alta.",
   "resumo_dia": [
     {
       "peso": "Prioridade 1 · Estônia + Rússia",
-      "texto": "Rotina civil e voos em Tallinn (TLL) seguem normais após o Natal. Fronteiras terrestres com a Rússia permanecem fechadas preventivamente, com fortificações concluídas ao longo do rio Narva."
+      "texto": "Estônia, Letônia e Lituânia avançam na Linha de Defesa Báltica (bunkers e obstáculos nas fronteiras leste), enquanto a rotina civil e os voos em Tallinn (TLL) seguem normais."
     },
     {
-      "peso": "Prioridade 2 · Vizinhos (Finlândia / Golfo)",
-      "texto": "Finlândia informou em 25/12 que o objeto abatido por seus caças em 23/12 era provavelmente um míssil russo Kh-101, e reportou nova suspeita de violação aérea perto de Porvoo (Golfo da Finlândia). Autoridades finlandesas descartaram ataque deliberado contra o país; OTAN condenou os incidentes."
+      "peso": "Prioridade 2 · Vizinhos (Finlândia & Polônia)",
+      "texto": "Finlândia convocou o embaixador russo após apurar que um cargueiro militar An-124 violou o espaço aéreo perto de Porvoo (Golfo da Finlândia) por ~2 min. Hoje (26/12), caças da Polônia interceptaram um avião russo Il-20 sem transponder sobre águas internacionais do Mar Báltico."
     },
     {
       "peso": "Prioridade 3 · Ucrânia / OTAN",
-      "texto": "Trégua temporária de Natal (23–25/12) expirou com retomada de ataques aéreos entre Rússia e Ucrânia na madrugada de 25 para 26/12. Secretário-geral da OTAN (Mark Rutte) reforçou vigilância no flanco leste."
+      "texto": "Após o fim da trégua de 48h de Natal, a Rússia retomou ataques contra Kyiv e autoridades russas rejeitaram perspectivas imediatas do plano de paz de 20 pontos; líderes nórdicos e bálticos emitiram declaração conjunta cobrando firmeza da OTAN."
     }
   ],
   "fuga_capa": {
@@ -67,18 +67,6 @@
     "fonte_url": "https://x.com/oko_gora_tg",
     "legenda": "Rotas dos drones ucranianos na noite de 25 para 26/12 rumo ao interior da Rússia (@oko_gora_tg)."
   },
-  "destaques_visuais": [
-    {
-      "titulo": "Polônia & Finlândia · Declaração Oficial (Defesa)",
-      "img_url": "img/polonia_finlandia_2026-12-26.png",
-      "legenda": "Ministro da Defesa da Polônia (@KosiniakKamysz): solidariedade total à Finlândia e reforço conjunto da ala leste da OTAN."
-    },
-    {
-      "titulo": "São Petersburgo · Árvore de Natal Hackeada",
-      "img_url": "img/arvore_spb_2026-12-26.jpg",
-      "legenda": "Árvore de Natal no centro de São Petersburgo iluminada em azul e amarelo (Carl Bildt / NEXTA)."
-    }
-  ],
   "painel_tempo_real": {
     "titulo": "Monitor the Situation · Painel em Tempo Real",
     "desc": "Toque na imagem para abrir o mapa em tempo real do Leste Europeu",
@@ -91,98 +79,110 @@
     "titulo": "Câmera ao vivo · Kingisepp (25 km da divisa com Narva)",
     "embed_url": "https://cam-world.ru/pt/cams/kingisepp-bolshoy-bulvar-00000471"
   },
+  "destaques_visuais": [
+    {
+      "titulo": "Polônia & Finlândia · Declaração Oficial (Defesa)",
+      "img_url": "img/polonia_finlandia_2026-12-26.png",
+      "legenda": "Ministro da Defesa da Polônia (@KosiniakKamysz): solidariedade total à Finlândia e reforço conjunto da ala leste da OTAN."
+    },
+    {
+      "titulo": "São Petersburgo · Árvore de Natal Hackeada",
+      "img_url": "img/arvore_spb_2026-12-26.jpg",
+      "legenda": "Árvore de Natal no centro de São Petersburgo iluminada em azul e amarelo (Carl Bildt / NEXTA)."
+    }
+  ],
   "capas": [
     {
       "fonte": "ERR News",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Fronteira terrestre leste segue fechada por precaução; rotina aérea e urbana em Tallinn normal no pós-Natal.",
-      "hora": "Estônia + Rússia",
+      "manchete": "Líderes nórdicos e bálticos emitem declaração conjunta de solidariedade à Finlândia; rotina em Tallinn normal.",
+      "hora": "Estônia + Báltico",
       "url": "https://www.err.ee/en"
     },
     {
       "fonte": "YLE News",
       "vies": "Finlândia · Prioridade 2",
-      "manchete": "Finlândia confirma que alvo abatido por caças era provavelmente míssil Kh-101 e apura violação perto de Porvoo.",
+      "manchete": "Finlândia convoca embaixador russo após avião militar An-124 violar espaço aéreo perto de Porvoo.",
       "hora": "Vizinhos · Golfo da Finlândia",
       "url": "https://yle.fi/news"
     },
     {
       "fonte": "TVP World",
-      "vies": "Polônia · Prioridade 2/4",
-      "manchete": "OTAN e UE condenam incidentes no espaço aéreo finlandês e mantêm prontidão aérea no flanco leste.",
-      "hora": "Vizinhos / OTAN",
+      "vies": "Polônia · Prioridade 2",
+      "manchete": "Caças poloneses interceptam avião de reconhecimento russo Il-20 sem transponder sobre o Mar Báltico.",
+      "hora": "Vizinhos · Mar Báltico",
       "url": "https://tvpworld.com/"
     },
     {
-      "fonte": "Postimees",
-      "vies": "Estônia · Prioridade 1",
-      "manchete": "Fortificações no corredor do rio Narva concluídas enquanto autoridades acompanham segurança regional.",
+      "fonte": "The Defense Post",
+      "vies": "Báltico · Prioridade 1",
+      "manchete": "Estônia, Letônia e Lituânia avançam com bunkers e obstáculos na Linha de Defesa Báltica.",
       "hora": "Estônia · Fronteira",
-      "url": "https://news.postimees.ee/"
+      "url": "https://www.thedefensepost.com/"
     },
     {
       "fonte": "ISW · Study of War",
       "vies": "Verificado · Prioridade 3",
-      "manchete": "Fim da trégua de Natal expõe ausência de monitoramento efetivo; combates e ataques aéreos retomados.",
+      "manchete": "Moscou rejeita plano de paz de 20 pontos e retoma ataques de longo alcance após fim da trégua de Natal.",
       "hora": "Análise Oficial",
       "url": "https://understandingwar.org/analysis/russia-ukraine/"
     },
     {
       "fonte": "Ukrainska Pravda",
       "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Infraestrutura em Kyiv sofre danos após retomada de ataques russos após o Natal.",
+      "manchete": "Kyiv registra novos ataques após expiração da pausa de 48 horas.",
       "hora": "Ucrânia",
       "url": "https://www.pravda.com.ua/eng/"
     },
     {
       "fonte": "Kyiv Independent",
       "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Balanço de ataques pós-trégua e cobertura da defesa aérea ucraniana.",
+      "manchete": "Impactos em infraestrutura após retomada dos bombardeios pós-Natal.",
       "hora": "Ucrânia",
       "url": "https://kyivindependent.com/"
     },
     {
       "fonte": "The Guardian",
       "vies": "Europa · Prioridade 4",
-      "manchete": "Kaja Kallas e Mark Rutte cobram firmeza após incidentes aéreos russos sobre o Golfo da Finlândia.",
+      "manchete": "OTAN reforça vigilância aérea no flanco leste após incidentes no Golfo da Finlândia e Mar Báltico.",
       "hora": "Europa / OTAN",
       "url": "https://www.theguardian.com/world"
     },
     {
       "fonte": "Reuters",
       "vies": "Global · Mercados",
-      "manchete": "S&P 500 e bolsas europeias encerraram véspera de Natal em alta antes do recesso.",
+      "manchete": "Mercados globais em recesso de fim de semana após fechamento positivo pré-Natal.",
       "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Moscou reporta interceptação de drones após término da pausa de Natal.",
+      "manchete": "Chancelaria russa minimiza convocação diplomática e mantém discurso duro sobre negociações.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
   "youtube_embed": {
-    "video_id": "TmoW2kmUlKo",
-    "canal": "TVP World (Rodízio de hoje · 26/12)",
-    "titulo": "Finland intercepts suspected Russian missile | World News Tonight"
+    "video_id": "Mr2GOwPmOAk",
+    "canal": "Professor Gerdes (Rodízio noite · 26/12)",
+    "titulo": "Zelenskyy Warns What Putin Is Preparing Before New Year’s"
   },
   "youtube": [
     {
-      "canal": "UATV English",
-      "titulo": "+1,200 km² and 73 settlements! The Ukrainian army TURNED THE FRONT AROUND in 2026",
-      "url": "https://www.youtube.com/watch?v=pPKYyKTG784"
-    },
-    {
       "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "Update from Ukraine | Operation Vivaldi",
-      "url": "https://www.youtube.com/watch?v=ctWVj_rkOGg"
+      "titulo": "Update from Ukraine | Russia’s Christmas Offensive",
+      "url": "https://www.youtube.com/watch?v=UGwYYNxxaDQ"
     },
     {
-      "canal": "Professor HOC",
-      "titulo": "Previsões para 2027: O ano mais importante da década",
-      "url": "https://www.youtube.com/watch?v=OWLRQhH1k_o"
+      "canal": "UATV English",
+      "titulo": "Russians launched a pre-Christmas offensive — 19 armored vehicles lost",
+      "url": "https://www.youtube.com/watch?v=_esdJpxZI3k"
+    },
+    {
+      "canal": "Kanal 13",
+      "titulo": "Frontline update",
+      "url": "https://www.youtube.com/watch?v=ONvH3cz478c"
     }
   ],
   "imagem_perdas": {
