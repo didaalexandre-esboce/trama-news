@@ -55,11 +55,16 @@
       "texto": "Balanço de fim de ano do ISW aponta que a Ucrânia frustrou o objetivo russo de tomar todo o Donetsk em 2026, enquanto disputas de guerra eletrônica e ataques a pontes logísticas continuam. Mais 700 prisioneiros ucranianos previstos para retorno antes do Ano Novo."
     }
   ],
-  "fuga_capa": {
-    "titulo": "Operação Volta pra Casa · Keila → Luxemburgo (clique na imagem)",
-    "img_url": "img/capa_fuga_divertida.jpg",
-    "link": "fuga.html",
-    "legenda": "Toque na ilustração acima para abrir a página completa: vídeo curto explicando o infográfico, rotas de saída e áudio completo."
+  "fuga_capa": null,
+  "aeroporto_tll": {
+    "titulo": "Aeroporto de Tallinn (TLL) · Acompanhamento de Voos",
+    "url": "https://airport.ee/en/flights/",
+    "voos": [
+      { "data": "Qua, 30 Dez", "hora": "21:03", "destino": "Helsinque", "voo": "AY 1028", "cia": "Finnair", "status": "Partiu" },
+      { "data": "Qua, 30 Dez", "hora": "21:30", "destino": "Barcelona", "voo": "FR 9914", "cia": "Ryanair", "status": "Embarque" },
+      { "data": "Qua, 30 Dez", "hora": "22:40", "destino": "Helsinque", "voo": "AY 1032", "cia": "Finnair", "status": "No horário" },
+      { "data": "Qui, 31 Dez", "hora": "04:00", "destino": "Sharm El Sheikh", "voo": "0S 2546", "cia": "Sky Vision", "status": "Previsto" }
+    ]
   },
   "imagem_capa": {
     "titulo": "Mapa de Incursão de Drones na Rússia · 26/12 (Oko Gora)",
@@ -74,10 +79,10 @@
     "url": "https://monitor-the-situation.com/eastern-europe"
   },
   "camera_capa": null,
-  "nota_dida": "Esta câmera ao vivo é da rua principal no centro de Kingisepp, a última cidade russa (e última parada da linha de trem) a ~25 km da divisa com Narva, na Estônia. Serve como um termômetro simples: qualquer movimentação terrestre relevante rumo à fronteira teria que passar por ali — e como vocês podem ver ao vivo, a cidade segue tranquila. Tudo sob controle — aproveitem Keila em paz.",
+  "nota_dida": "Alternando hoje a câmera para as torres da Levira SkyView (Tallinn, Pärnu e Tartu), que pegam o horizonte bem longe por toda a Estônia. Também coloquei na capa o painel do Aeroporto de Tallinn (TLL) para já irmos acompanhando os voos até o retorno de vocês no dia 2. Tudo tranquilo — aproveitem a virada do ano em paz.",
   "video_dida": {
-    "titulo": "Câmera ao vivo · Kingisepp (25 km da divisa com Narva)",
-    "embed_url": "https://cam-world.ru/pt/cams/kingisepp-bolshoy-bulvar-00000471"
+    "titulo": "Câmera ao vivo · Levira SkyView (Tallinn / Pärnu / Tartu)",
+    "embed_url": "https://skyview.ee/"
   },
   "destaques_visuais": [
     {
