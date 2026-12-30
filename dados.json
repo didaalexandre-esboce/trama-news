@@ -1,58 +1,58 @@
 {
-  "data_edicao": "Sábado, 26 de dezembro de 2026 · Edição da Noite",
-  "ultima_atualizacao": "26/12/2026 · 23:30 (BRT)",
+  "data_edicao": "Quarta-feira, 30 de dezembro de 2026",
+  "ultima_atualizacao": "30/12/2026 · 16:25 (BRT)",
   "nivel": "amarelo",
-  "titulo_nivel": "Observação no Mar Báltico e Golfo da Finlândia · Rotina normal em Keila e Tallinn",
+  "titulo_nivel": "Amarelo baixo (observação no Báltico) · Rotina normal em Keila e Tallinn",
   "mercados": [
     {
       "nome": "EUR/BRL",
-      "valor": "R$ 6,05",
-      "variacao": "+0,17%",
-      "tendencia": "up",
-      "serie": [6.09, 6.07, 6.06, 6.04, 6.05]
+      "valor": "R$ 6,03",
+      "variacao": "-0,33%",
+      "tendencia": "down",
+      "serie": [6.07, 6.06, 6.04, 6.05, 6.03]
     },
     {
       "nome": "USD/BRL",
-      "valor": "R$ 5,65",
-      "variacao": "-0,18%",
-      "tendencia": "down",
-      "serie": [5.69, 5.68, 5.67, 5.66, 5.65]
+      "valor": "R$ 5,66",
+      "variacao": "+0,18%",
+      "tendencia": "up",
+      "serie": [5.68, 5.67, 5.66, 5.65, 5.66]
     },
     {
       "nome": "Euro Stoxx 50",
-      "valor": "6.257,20",
-      "variacao": "+0,25%",
+      "valor": "6.309,00",
+      "variacao": "+0,83%",
       "tendencia": "up",
-      "serie": [6119, 6126, 6180, 6235, 6257]
+      "serie": [6126, 6180, 6235, 6257, 6309]
     },
     {
       "nome": "S&P 500",
-      "valor": "7.430,93",
-      "variacao": "+0,71%",
-      "tendencia": "up",
-      "serie": [7210, 7301, 7327, 7378, 7431]
+      "valor": "7.393,00",
+      "variacao": "-0,51%",
+      "tendencia": "down",
+      "serie": [7301, 7327, 7378, 7431, 7393]
     },
     {
       "nome": "Ibovespa",
-      "valor": "166.987",
-      "variacao": "+0,63%",
+      "valor": "168.440",
+      "variacao": "+0,87%",
       "tendencia": "up",
-      "serie": [165061, 165200, 165500, 166000, 166987]
+      "serie": [165200, 165500, 166000, 166987, 168440]
     }
   ],
-  "nota_mercados": "Último fechamento (24/12 · fim de semana): Euro em R$ 6,05, Dólar em R$ 5,65; S&P 500 (+0,71%), Euro Stoxx 50 (+0,25%) e Ibovespa (+0,63%) em alta.",
+  "nota_mercados": "Último pregão de 2026 no Brasil (30/12): Euro comercial fechou perto de R$ 6,03, Dólar a R$ 5,66; Ibovespa encerrou o ano em 168.440 pts (+0,87%) e Euro Stoxx 50 avançou a 6.309 pts.",
   "resumo_dia": [
     {
       "peso": "Prioridade 1 · Estônia + Rússia",
-      "texto": "Estônia, Letônia e Lituânia avançam na Linha de Defesa Báltica (bunkers e obstáculos nas fronteiras leste), enquanto a rotina civil e os voos em Tallinn (TLL) seguem normais."
+      "texto": "Na Estônia, especialistas do ICDS comentaram à ERR (29/12) que a dissuasão aérea da OTAN segue essencial após os episódios no Golfo da Finlândia; rotina civil, estradas internas e voos em Tallinn (TLL) seguem totalmente normais para a virada do ano."
     },
     {
-      "peso": "Prioridade 2 · Vizinhos (Finlândia & Polônia)",
-      "texto": "Finlândia convocou o embaixador russo após apurar que um cargueiro militar An-124 violou o espaço aéreo perto de Porvoo (Golfo da Finlândia) por ~2 min. Hoje (26/12), caças da Polônia interceptaram um avião russo Il-20 sem transponder sobre águas internacionais do Mar Báltico."
+      "peso": "Prioridade 2 · Vizinhos (Finlândia / Báltico)",
+      "texto": "Putin telefonou ao presidente finlandês Alexander Stubb alegando que o míssil abatido em 23/12 entrou na Finlândia por 'falha técnica'; não houve novas violações aéreas nos últimos dias e a vigilância da OTAN segue reforçada."
     },
     {
-      "peso": "Prioridade 3 · Ucrânia / OTAN",
-      "texto": "Após o fim da trégua de 48h de Natal, a Rússia retomou ataques contra Kyiv e autoridades russas rejeitaram perspectivas imediatas do plano de paz de 20 pontos; líderes nórdicos e bálticos emitiram declaração conjunta cobrando firmeza da OTAN."
+      "peso": "Prioridade 3 · Ucrânia / Fim de Ano",
+      "texto": "Balanço de fim de ano do ISW aponta que a Ucrânia frustrou o objetivo russo de tomar todo o Donetsk em 2026, enquanto disputas de guerra eletrônica e ataques a pontes logísticas continuam. Mais 700 prisioneiros ucranianos previstos para retorno antes do Ano Novo."
     }
   ],
   "fuga_capa": {
@@ -65,7 +65,7 @@
     "titulo": "Mapa de Incursão de Drones na Rússia · 26/12 (Oko Gora)",
     "img_url": "img/mapa_drones_2026-12-26.jpg",
     "fonte_url": "https://x.com/oko_gora_tg",
-    "legenda": "Rotas dos drones ucranianos na noite de 25 para 26/12 rumo ao interior da Rússia (@oko_gora_tg)."
+    "legenda": "Rotas dos drones ucranianos rumo ao interior da Rússia (@oko_gora_tg)."
   },
   "painel_tempo_real": {
     "titulo": "Monitor the Situation · Painel em Tempo Real",
@@ -95,100 +95,100 @@
     {
       "fonte": "ERR News",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Líderes nórdicos e bálticos emitem declaração conjunta de solidariedade à Finlândia; rotina em Tallinn normal.",
+      "manchete": "ICDS analisa telefonema de Putin à Finlândia e reforça papel da defesa aérea da OTAN no Báltico.",
       "hora": "Estônia + Báltico",
       "url": "https://www.err.ee/en"
     },
     {
       "fonte": "YLE News",
       "vies": "Finlândia · Prioridade 2",
-      "manchete": "Finlândia convoca embaixador russo após avião militar An-124 violar espaço aéreo perto de Porvoo.",
-      "hora": "Vizinhos · Golfo da Finlândia",
+      "manchete": "Putin alega 'falha técnica' em míssil abatido pela Finlândia; líderes mantêm cautela.",
+      "hora": "Vizinhos · Finlândia",
       "url": "https://yle.fi/news"
     },
     {
-      "fonte": "TVP World",
-      "vies": "Polônia · Prioridade 2",
-      "manchete": "Caças poloneses interceptam avião de reconhecimento russo Il-20 sem transponder sobre o Mar Báltico.",
-      "hora": "Vizinhos · Mar Báltico",
-      "url": "https://tvpworld.com/"
+      "fonte": "Postimees",
+      "vies": "Estônia · Prioridade 1",
+      "manchete": "Fronteira leste segue fechada preventivamente; rotina de fim de ano normal em Tallinn.",
+      "hora": "Estônia · Fronteira",
+      "url": "https://news.postimees.ee/"
     },
     {
-      "fonte": "The Defense Post",
-      "vies": "Báltico · Prioridade 1",
-      "manchete": "Estônia, Letônia e Lituânia avançam com bunkers e obstáculos na Linha de Defesa Báltica.",
-      "hora": "Estônia · Fronteira",
-      "url": "https://www.thedefensepost.com/"
+      "fonte": "TVP World",
+      "vies": "Polônia · Prioridade 3",
+      "manchete": "Mais 700 defensores ucranianos previstos para retorno em troca antes do Ano Novo.",
+      "hora": "Ucrânia / Polônia",
+      "url": "https://tvpworld.com/"
     },
     {
       "fonte": "ISW · Study of War",
       "vies": "Verificado · Prioridade 3",
-      "manchete": "Moscou rejeita plano de paz de 20 pontos e retoma ataques de longo alcance após fim da trégua de Natal.",
+      "manchete": "Balanço de 2026: Ucrânia impediu objetivo russo em Donetsk; guerra eletrônica cresce no front.",
       "hora": "Análise Oficial",
       "url": "https://understandingwar.org/analysis/russia-ukraine/"
     },
     {
-      "fonte": "Ukrainska Pravda",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Kyiv registra novos ataques após expiração da pausa de 48 horas.",
-      "hora": "Ucrânia",
-      "url": "https://www.pravda.com.ua/eng/"
-    },
-    {
       "fonte": "Kyiv Independent",
       "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Impactos em infraestrutura após retomada dos bombardeios pós-Natal.",
+      "manchete": "Ataques contra pontes logísticas russas em Rostov e pressão sobre infraestrutura na Crimeia.",
       "hora": "Ucrânia",
       "url": "https://kyivindependent.com/"
     },
     {
-      "fonte": "The Guardian",
-      "vies": "Europa · Prioridade 4",
-      "manchete": "OTAN reforça vigilância aérea no flanco leste após incidentes no Golfo da Finlândia e Mar Báltico.",
-      "hora": "Europa / OTAN",
-      "url": "https://www.theguardian.com/world"
+      "fonte": "Ukrainska Pravda",
+      "vies": "Ucrânia · Prioridade 3",
+      "manchete": "Combates posicionais em Donetsk e acompanhamento de ameaças aéreas de fim de ano.",
+      "hora": "Ucrânia",
+      "url": "https://www.pravda.com.ua/eng/"
+    },
+    {
+      "fonte": "The Defense Post",
+      "vies": "Báltico · Prioridade 4",
+      "manchete": "Linha de Defesa Báltica e fortificações na fronteira leste seguem em ritmo acelerado.",
+      "hora": "OTAN / Báltico",
+      "url": "https://www.thedefensepost.com/"
     },
     {
       "fonte": "Reuters",
       "vies": "Global · Mercados",
-      "manchete": "Mercados globais em recesso de fim de semana após fechamento positivo pré-Natal.",
+      "manchete": "Bolsas europeias fecham 2026 em alta; S&P 500 recua leve na reta final do ano.",
       "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Chancelaria russa minimiza convocação diplomática e mantém discurso duro sobre negociações.",
+      "manchete": "Declarações de Lavrov sobre OTAN e balanço econômico russo no fechamento de 2026.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
   "youtube_embed": {
-    "video_id": "Mr2GOwPmOAk",
-    "canal": "Professor Gerdes (Rodízio noite · 26/12)",
-    "titulo": "Zelenskyy Warns What Putin Is Preparing Before New Year’s"
+    "video_id": "EMETkuB64g8",
+    "canal": "TVP World (Rodízio · 30/12)",
+    "titulo": "Another 700 Ukrainian defenders set to return home before New Year | Ukraine Brief"
   },
   "youtube": [
     {
       "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "Update from Ukraine | Russia’s Christmas Offensive",
-      "url": "https://www.youtube.com/watch?v=UGwYYNxxaDQ"
+      "titulo": "American Fights for Russia | Update from Ukraine",
+      "url": "https://www.youtube.com/watch?v=IPtxunlQYGg"
     },
     {
       "canal": "UATV English",
-      "titulo": "Russians launched a pre-Christmas offensive — 19 armored vehicles lost",
-      "url": "https://www.youtube.com/watch?v=_esdJpxZI3k"
+      "titulo": "Russia cannot capture Vovchansk after four years of assaults",
+      "url": "https://www.youtube.com/watch?v=PAcwDe9-ATs"
     },
     {
-      "canal": "Kanal 13",
-      "titulo": "Frontline update",
-      "url": "https://www.youtube.com/watch?v=ONvH3cz478c"
+      "canal": "Greg Terry Experience",
+      "titulo": "Russia Is Hammering Kyiv. BUT Now Moscow Is Under Missile Alert.",
+      "url": "https://www.youtube.com/watch?v=2SqLbwlBWPY"
     }
   ],
   "imagem_perdas": {
     "titulo": "Quadro Diário · @DefenceU (26/12/2026)",
     "img_url": "img/perdas_defenceU_2026-12-26.jpg",
     "fonte_url": "https://x.com/DefenceU",
-    "legenda": "Arte oficial diária (@DefenceU · Estado-Maior da Ucrânia) — atualizado em 26/12/2026."
+    "legenda": "Arte oficial diária (@DefenceU · Estado-Maior da Ucrânia)."
   }
 }
