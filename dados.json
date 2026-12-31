@@ -1,22 +1,22 @@
 {
-  "data_edicao": "Quarta-feira, 30 de dezembro de 2026",
-  "ultima_atualizacao": "30/12/2026 · 16:25 (BRT)",
+  "data_edicao": "Quinta-feira, 31 de dezembro de 2026 · Véspera de Ano Novo",
+  "ultima_atualizacao": "31/12/2026 · 20:10 (BRT)",
   "nivel": "amarelo",
-  "titulo_nivel": "Amarelo baixo (observação no Báltico) · Rotina normal em Keila e Tallinn",
+  "titulo_nivel": "Amarelo baixo (acompanhamento preventivo na fronteira) · Rotina normal em Keila e Tallinn",
   "mercados": [
     {
       "nome": "EUR/BRL",
-      "valor": "R$ 6,03",
-      "variacao": "-0,33%",
-      "tendencia": "down",
-      "serie": [6.07, 6.06, 6.04, 6.05, 6.03]
+      "valor": "R$ 6,05",
+      "variacao": "+0,33%",
+      "tendencia": "up",
+      "serie": [6.06, 6.04, 6.05, 6.03, 6.05]
     },
     {
       "nome": "USD/BRL",
-      "valor": "R$ 5,66",
-      "variacao": "+0,18%",
+      "valor": "R$ 5,71",
+      "variacao": "+0,88%",
       "tendencia": "up",
-      "serie": [5.68, 5.67, 5.66, 5.65, 5.66]
+      "serie": [5.67, 5.66, 5.65, 5.66, 5.71]
     },
     {
       "nome": "Euro Stoxx 50",
@@ -40,37 +40,35 @@
       "serie": [165200, 165500, 166000, 166987, 168440]
     }
   ],
-  "nota_mercados": "Último pregão de 2026 no Brasil (30/12): Euro comercial fechou perto de R$ 6,03, Dólar a R$ 5,66; Ibovespa encerrou o ano em 168.440 pts (+0,87%) e Euro Stoxx 50 avançou a 6.309 pts.",
+  "nota_mercados": "Fechamento 31/12: Euro referência BCE em R$ 6,05 e Dólar spot em R$ 5,71; bolsas fechadas ou em recesso de Ano Novo.",
   "resumo_dia": [
     {
       "peso": "Prioridade 1 · Estônia + Rússia",
-      "texto": "Na Estônia, especialistas do ICDS comentaram à ERR (29/12) que a dissuasão aérea da OTAN segue essencial após os episódios no Golfo da Finlândia; rotina civil, estradas internas e voos em Tallinn (TLL) seguem totalmente normais para a virada do ano."
+      "texto": "Ministério da Defesa da Estônia relatou que a Rússia restaura pistas antigas da 2ª Guerra a menos de 200 km da fronteira e reforça infraestrutura na Ilha Moshchny (Golfo da Finlândia). Em resposta preventiva, a Estônia inicia redes antidrones em fevereiro, planeja ~200 bunkers e aperta regras aéreas a partir de 01/01."
     },
     {
-      "peso": "Prioridade 2 · Vizinhos (Finlândia / Báltico)",
-      "texto": "Putin telefonou ao presidente finlandês Alexander Stubb alegando que o míssil abatido em 23/12 entrou na Finlândia por 'falha técnica'; não houve novas violações aéreas nos últimos dias e a vigilância da OTAN segue reforçada."
+      "peso": "Prioridade 1 · Defesa & Planejamento",
+      "texto": "ERR News confirmou proposta de longo prazo (2026–2035) para registro/preparação militar aos 16 anos (ingresso efetivo segue aos 18) e meta de voluntariado feminino. Análise citada de Khodorkovsky aponta que a Estônia mobilizaria 50–70 mil soldados e a Rússia não dispõe dos 200–300 mil necessários para romper defesas."
     },
     {
-      "peso": "Prioridade 3 · Ucrânia / Fim de Ano",
-      "texto": "Balanço de fim de ano do ISW aponta que a Ucrânia frustrou o objetivo russo de tomar todo o Donetsk em 2026, enquanto disputas de guerra eletrônica e ataques a pontes logísticas continuam. Mais 700 prisioneiros ucranianos previstos para retorno antes do Ano Novo."
+      "peso": "Prioridade 3 · Ucrânia / Ano Novo",
+      "texto": "Rússia e Ucrânia iniciaram trégua temporária de 48h para o Ano Novo à meia-noite de 31/12, acompanhada de grande troca de ~700 prisioneiros."
     }
   ],
   "fuga_capa": null,
   "aeroporto_tll": {
-    "titulo": "Aeroporto de Tallinn (TLL) · Acompanhamento de Voos",
+    "titulo": "Aeroporto de Tallinn (TLL) · Acompanhamento de Retorno",
     "url": "https://airport.ee/en/flights/",
     "voos": [
-      { "data": "Qua, 30 Dez", "hora": "21:03", "destino": "Helsinque", "voo": "AY 1028", "cia": "Finnair", "status": "Partiu" },
-      { "data": "Qua, 30 Dez", "hora": "21:30", "destino": "Barcelona", "voo": "FR 9914", "cia": "Ryanair", "status": "Embarque" },
-      { "data": "Qua, 30 Dez", "hora": "22:40", "destino": "Helsinque", "voo": "AY 1032", "cia": "Finnair", "status": "No horário" },
-      { "data": "Qui, 31 Dez", "hora": "04:00", "destino": "Sharm El Sheikh", "voo": "0S 2546", "cia": "Sky Vision", "status": "Previsto" }
+      { "data": "Qui, 31 Dez", "hora": "Operando", "destino": "Tallinn (TLL) · Rotina Normal", "voo": "Chegadas & Partidas", "cia": "Sem restrições aéreas", "status": "Normal" },
+      { "data": "Seg / Ter", "hora": "Previsto", "destino": "Luxemburgo (LUX)", "voo": "Retorno Kairi & Filhas", "cia": "Acompanhar ao vivo", "status": "Em aberto" }
     ]
   },
   "imagem_capa": {
-    "titulo": "Mapa de Incursão de Drones na Rússia · 26/12 (Oko Gora)",
+    "titulo": "Mapa de Incursão de Drones na Rússia · Referência",
     "img_url": "img/mapa_drones_2026-12-26.jpg",
     "fonte_url": "https://x.com/oko_gora_tg",
-    "legenda": "Rotas dos drones ucranianos rumo ao interior da Rússia (@oko_gora_tg)."
+    "legenda": "Mapeamento de rotas (@oko_gora_tg)."
   },
   "painel_tempo_real": {
     "titulo": "Monitor the Situation · Painel em Tempo Real",
@@ -79,115 +77,120 @@
     "url": "https://monitor-the-situation.com/eastern-europe"
   },
   "camera_capa": null,
-  "nota_dida": "Alternando hoje a câmera para as torres da Levira SkyView (Tallinn, Pärnu e Tartu), que pegam o horizonte bem longe por toda a Estônia. Também coloquei na capa o painel do Aeroporto de Tallinn (TLL) para já irmos acompanhando os voos até o retorno de vocês no dia 2. Tudo tranquilo — aproveitem a virada do ano em paz.",
+  "nota_dida": "André já chegou bem a Luxemburgo e estamos acompanhando aqui a Estônia para a família da Kairi e a chegada dela na segunda ou terça. Alternando hoje a câmera ao vivo de volta para Kingisepp (25 km da divisa com Narva) — tudo calmo na rua principal. Feliz Ano Novo para todos nós!",
   "video_dida": {
-    "titulo": "Câmera ao vivo · Levira SkyView (Tallinn / Pärnu / Tartu)",
-    "embed_url": "https://skyview.ee/"
+    "titulo": "Câmera ao vivo · Kingisepp (25 km da divisa com Narva)",
+    "embed_url": "https://cam-world.ru/pt/cams/kingisepp-bolshoy-bulvar-00000471"
   },
   "destaques_visuais": [
     {
-      "titulo": "Polônia & Finlândia · Declaração Oficial (Defesa)",
-      "img_url": "img/polonia_finlandia_2026-12-26.png",
-      "legenda": "Ministro da Defesa da Polônia (@KosiniakKamysz): solidariedade total à Finlândia e reforço conjunto da ala leste da OTAN."
+      "titulo": "Defesa da Estônia · Pistas antigas a <200 km & Redes Antidrones",
+      "img_url": "img/print_aerodromos_3112.jpg",
+      "legenda": "@StratcomCentre (31/12): Estônia acompanha restauração de pistas antigas e instala redes antidrones e ~200 bunkers."
     },
     {
-      "titulo": "São Petersburgo · Árvore de Natal Hackeada",
-      "img_url": "img/arvore_spb_2026-12-26.jpg",
-      "legenda": "Árvore de Natal no centro de São Petersburgo iluminada em azul e amarelo (Carl Bildt / NEXTA)."
+      "titulo": "ERR / Defesa · Proposta de Alistamento (2026–2035)",
+      "img_url": "img/print_alistamento_3112.jpg",
+      "legenda": "Proposta para registro preparatório aos 16 anos (ingresso efetivo continua aos 18) e incentivo ao voluntariado feminino."
+    },
+    {
+      "titulo": "Análise · Capacidade de Dissuasão da Estônia",
+      "img_url": "img/print_khodorkovsky_3112.jpg",
+      "legenda": "Khodorkovsky (@Mylovanov): Estônia mobilizaria 50–70 mil soldados; Rússia não tem 200–300 mil disponíveis."
     }
   ],
   "capas": [
     {
+      "fonte": "Kyiv Independent",
+      "vies": "Ucrânia · Prioridade 1",
+      "manchete": "Ministério da Defesa da Estônia alerta para restauração russa de aeródromos da 2ª Guerra a <200 km da fronteira.",
+      "hora": "Estônia + Rússia",
+      "url": "https://kyivindependent.com/"
+    },
+    {
       "fonte": "ERR News",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "ICDS analisa telefonema de Putin à Finlândia e reforça papel da defesa aérea da OTAN no Báltico.",
-      "hora": "Estônia + Báltico",
+      "manchete": "Proposta de registro militar aos 16 anos (entrada aos 18) mira planejamento demográfico 2026–2035.",
+      "hora": "Estônia · Defesa",
       "url": "https://www.err.ee/en"
     },
     {
-      "fonte": "YLE News",
-      "vies": "Finlândia · Prioridade 2",
-      "manchete": "Putin alega 'falha técnica' em míssil abatido pela Finlândia; líderes mantêm cautela.",
-      "hora": "Vizinhos · Finlândia",
-      "url": "https://yle.fi/news"
+      "fonte": "Meduza",
+      "vies": "Independente · Prioridade 1/2",
+      "manchete": "Rússia amplia infraestrutura na Ilha Moshchny (Golfo da Finlândia) e reforça hangares perto da fronteira.",
+      "hora": "Golfo da Finlândia",
+      "url": "https://meduza.io/en"
     },
     {
       "fonte": "Postimees",
       "vies": "Estônia · Prioridade 1",
-      "manchete": "Fronteira leste segue fechada preventivamente; rotina de fim de ano normal em Tallinn.",
+      "manchete": "Regras reforçadas de espaço aéreo e drones entram em vigor em 1º de janeiro; túneis antidrones começam em fevereiro.",
       "hora": "Estônia · Fronteira",
       "url": "https://news.postimees.ee/"
     },
     {
-      "fonte": "TVP World",
-      "vies": "Polônia · Prioridade 3",
-      "manchete": "Mais 700 defensores ucranianos previstos para retorno em troca antes do Ano Novo.",
-      "hora": "Ucrânia / Polônia",
-      "url": "https://tvpworld.com/"
-    },
-    {
-      "fonte": "ISW · Study of War",
-      "vies": "Verificado · Prioridade 3",
-      "manchete": "Balanço de 2026: Ucrânia impediu objetivo russo em Donetsk; guerra eletrônica cresce no front.",
-      "hora": "Análise Oficial",
+      "fonte": "Courthouse News / ISW",
+      "vies": "Global · Prioridade 3",
+      "manchete": "Trégua de 48h de Ano Novo e troca de ~700 prisioneiros marcam virada de 2026 para 2027.",
+      "hora": "Ucrânia / Ano Novo",
       "url": "https://understandingwar.org/analysis/russia-ukraine/"
     },
     {
-      "fonte": "Kyiv Independent",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Ataques contra pontes logísticas russas em Rostov e pressão sobre infraestrutura na Crimeia.",
-      "hora": "Ucrânia",
-      "url": "https://kyivindependent.com/"
+      "fonte": "TVP World",
+      "vies": "Polônia · Prioridade 4",
+      "manchete": "Flanco leste da OTAN mantém vigilância aérea e acelera barreiras físicas de fronteira.",
+      "hora": "OTAN / Polônia",
+      "url": "https://tvpworld.com/"
+    },
+    {
+      "fonte": "YLE News",
+      "vies": "Finlândia · Prioridade 2",
+      "manchete": "Finlândia e países bálticos monitoram movimentações russas no Golfo da Finlândia.",
+      "hora": "Nórdicos",
+      "url": "https://yle.fi/news"
     },
     {
       "fonte": "Ukrainska Pravda",
-      "vies": "Ucrânia · Prioridade 3",
-      "manchete": "Combates posicionais em Donetsk e acompanhamento de ameaças aéreas de fim de ano.",
-      "hora": "Ucrânia",
+      "vies": "Ucrânia · Prioridade 1/3",
+      "manchete": "Estônia avança com 35 km de linhas defensivas e projeto de 600 bunkers até o fim de 2027.",
+      "hora": "Defesa Báltica",
       "url": "https://www.pravda.com.ua/eng/"
-    },
-    {
-      "fonte": "The Defense Post",
-      "vies": "Báltico · Prioridade 4",
-      "manchete": "Linha de Defesa Báltica e fortificações na fronteira leste seguem em ritmo acelerado.",
-      "hora": "OTAN / Báltico",
-      "url": "https://www.thedefensepost.com/"
     },
     {
       "fonte": "Reuters",
       "vies": "Global · Mercados",
-      "manchete": "Bolsas europeias fecham 2026 em alta; S&P 500 recua leve na reta final do ano.",
+      "manchete": "Euro fecha o ano perto de R$ 6,05 e Dólar a R$ 5,71 no último dia de 2026.",
       "hora": "Mercados",
       "url": "https://www.reuters.com/"
     },
     {
       "fonte": "The Moscow Times",
       "vies": "Independente",
-      "manchete": "Declarações de Lavrov sobre OTAN e balanço econômico russo no fechamento de 2026.",
+      "manchete": "Moscou encerra 2026 com impasse territorial e troca de prisioneiros na virada do ano.",
       "hora": "Rússia · Contexto",
       "url": "https://www.themoscowtimes.com/"
     }
   ],
   "youtube_embed": {
     "video_id": "EMETkuB64g8",
-    "canal": "TVP World (Rodízio · 30/12)",
+    "canal": "TVP World · Retrospectiva & Troca de Prisioneiros",
     "titulo": "Another 700 Ukrainian defenders set to return home before New Year | Ukraine Brief"
   },
   "youtube": [
     {
       "canal": "Denys Davydov (@CaptainDeny)",
-      "titulo": "American Fights for Russia | Update from Ukraine",
-      "url": "https://www.youtube.com/watch?v=IPtxunlQYGg"
+      "titulo": "Update from Ukraine",
+      "url": "https://www.youtube.com/@DenysDavydov"
     },
     {
       "canal": "UATV English",
-      "titulo": "Russia cannot capture Vovchansk after four years of assaults",
-      "url": "https://www.youtube.com/watch?v=PAcwDe9-ATs"
+      "titulo": "Cobertura diária do front",
+      "url": "https://www.youtube.com/@UATVEnglish"
     },
     {
-      "canal": "Greg Terry Experience",
-      "titulo": "Russia Is Hammering Kyiv. BUT Now Moscow Is Under Missile Alert.",
-      "url": "https://www.youtube.com/watch?v=2SqLbwlBWPY"
+      "canal": "Professor HOC",
+      "titulo": "Análise geopolítica",
+      "url": "https://www.youtube.com/@ProfessorHOC"
     }
   ],
   "imagem_perdas": {
